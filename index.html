@@ -1,824 +1,1450 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>الصيانة الشاملة 19081 | صيانة منزلية فورية لجميع الأجهزة المنزلية والماركات في مصر</title>
-    <meta name="description" content="الصيانة الشاملة 19081 - صيانة ثلاجات، غسالات، ديب فريزر، تكييفات، غسالات أطباق، سخانات، بوتاجازات لجميع الماركات في القاهرة والجيزة و6 أكتوبر والعاشر من رمضان والعبور.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        html { scroll-behavior: smooth; }
-        body { font-family: 'Cairo', sans-serif; background-color: #f9fbfd; color: #0f172a; overflow-x: hidden; }
-        .page-section { display: none; animation: fadeIn 0.35s ease-in-out; }
-        .page-section.active { display: block; }
-        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
-        @keyframes pulseRing {
-            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
-            70% { transform: scale(1); box-shadow: 0 0 0 14px rgba(16, 185, 129, 0); }
-            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>k service 1 | Refrigerators, Deep Freezers &amp; Washing Machines Showcase Egypt</title>
+  <meta name="description" content="Explore new No-Frost Refrigerators, Upright & Chest Deep Freezers, and Inverter Washing Machines at k service 1 Egypt. Call Hotline 19081 or WhatsApp 01102670999." />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            sans: ['"Inter"', 'ui-sans-serif', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace'],
+          },
+          colors: {
+            alabaster: '#FAF9F6',
+            obsidian: '#121316',
+            graphite: '#1C1E24',
+            champagne: '#C8963E',
+            champagnelight: '#DFB15B',
+            amberdeep: '#9A6E23',
+            stonewarm: '#E8E4DC',
+            emeraldwa: '#0F5132',
+            hotline: '#B91C1C',
+            hotlinedark: '#8F1414',
+          }
         }
-        .whatsapp-pulse { animation: pulseRing 2s infinite; }
-    </style>
+      }
+    }
+  </script>
+
+  <style>
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAF9F6;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #D1CBC0;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #121316;
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+    .view-transition {
+      animation: architecturalFade 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    @keyframes architecturalFade {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes hotlinePulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(185, 28, 28, 0.45); }
+      50% { box-shadow: 0 0 0 9px rgba(185, 28, 28, 0); }
+    }
+    .pulse-hotline {
+      animation: hotlinePulse 2.2s infinite;
+    }
+  </style>
 </head>
-<body class="antialiased flex flex-col min-h-screen">
+<body class="bg-alabaster text-obsidian font-sans antialiased selection:bg-champagne selection:text-obsidian flex flex-col min-h-screen">
 
-    <!-- Light Top Announcement Bar -->
-    <div class="text-xs sm:text-sm py-2 px-4 border-b" style="background-color: #f0f9ff; color: #1e293b; border-color: #bae6fd;">
-        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
-            <div class="flex items-center gap-2 font-bold">
-                <i class="fa-solid fa-clock" style="color: #0284c7;"></i>
-                <span>منظومة متكاملة وشاملة لصيانة كافة الأجهزة المنزلية وجميع الماركات في مصر</span>
-            </div>
-            <div class="flex items-center gap-3 mr-auto sm:mr-0">
-                <a href="tel:19081" class="flex items-center gap-1.5 font-extrabold px-3.5 py-1 rounded-full text-white transition shadow-sm" style="background-color: #0284c7;">
-                    <i class="fa-solid fa-phone-volume animate-bounce"></i>
-                    <span>الخط الساخن: 19081</span>
-                </a>
-            </div>
-        </div>
+  <!-- Top Obsidian & Champagne Direct Hotline Strip -->
+  <div class="bg-obsidian text-alabaster text-xs py-2.5 px-4 border-b border-white/10">
+    <div class="max-w-7xl mx-auto flex flex-col lg:flex-row justify-between items-center gap-2 text-center lg:text-left">
+      <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2.5">
+        <span class="inline-flex items-center font-semibold text-champagnelight tracking-wide">
+          <span class="w-2 h-2 rounded-full bg-champagne mr-2 animate-pulse"></span>
+          k service 1 • Egypt Modern Home Appliances Catalog
+        </span>
+        <span class="hidden sm:inline text-white/25">|</span>
+        <span class="text-stone-300">Refrigerators • Deep Freezers • Washing Machines</span>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 font-semibold">
+        <a href="tel:19081" class="inline-flex items-center px-3.5 py-1 rounded-full bg-hotline hover:bg-hotlinedark text-white font-mono tabular-nums font-extrabold tracking-wide shadow-xs transition">
+          <svg class="w-3.5 h-3.5 mr-1.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          HOTLINE: 19081
+        </a>
+        <a href="https://wa.me/201102670999" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-3 py-1 rounded-full bg-emeraldwa hover:bg-emerald-800 text-white tabular-nums transition">
+          <svg class="w-3.5 h-3.5 mr-1.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          WhatsApp: 01102670999
+        </a>
+        <a href="tel:01226439866" class="hidden md:inline-flex items-center font-mono tabular-nums text-champagnelight hover:text-white transition px-1">
+          01226439866
+        </a>
+        <span class="hidden md:inline text-white/25">|</span>
+        <a href="tel:01227435877" class="hidden md:inline-flex items-center font-mono tabular-nums text-champagnelight hover:text-white transition px-1">
+          01227435877
+        </a>
+      </div>
     </div>
+  </div>
 
-    <!-- Main Sticky Light Navbar -->
-    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-20">
-                <!-- Brand Logo -->
-                <div onclick="navigateTo('home')" class="flex items-center gap-3 cursor-pointer group">
-                    <div class="w-12 h-12 rounded-2xl flex items-center justify-center text-white shadow-md group-hover:scale-105 transition" style="background-color: #0284c7;">
-                        <i class="fa-solid fa-screwdriver-wrench text-2xl"></i>
-                    </div>
-                    <div>
-                        <span class="block text-base sm:text-xl font-black leading-tight text-slate-900">k3-syana1 19081</span>
-                        <span class="block text-xs font-bold" style="color: #0284c7;">رعاية شاملة من الفحص وحتى الضمان</span>
-                    </div>
-                </div>
-
-                <!-- Desktop Nav -->
-                <nav class="hidden lg:flex items-center gap-1.5">
-                    <button onclick="navigateTo('home')" data-nav="home" class="nav-btn px-4 py-2.5 rounded-xl font-bold text-sm transition text-white shadow-sm" style="background-color: #0284c7;">الرئيسية</button>
-                    <button onclick="navigateTo('brands')" data-nav="brands" class="nav-btn px-4 py-2.5 rounded-xl font-bold text-sm text-slate-700 hover:bg-slate-100 transition">خدمة الصيانة لكل الماركات</button>
-                    <button onclick="navigateTo('about')" data-nav="about" class="nav-btn px-4 py-2.5 rounded-xl font-bold text-sm text-slate-700 hover:bg-slate-100 transition">من نحن</button>
-                    <button onclick="navigateTo('contact')" data-nav="contact" class="nav-btn px-4 py-2.5 rounded-xl font-bold text-sm text-slate-700 hover:bg-slate-100 transition">اتصل بنا</button>
-                    <button onclick="navigateTo('privacy')" data-nav="privacy" class="nav-btn px-4 py-2.5 rounded-xl font-bold text-sm text-slate-700 hover:bg-slate-100 transition">سياسة الخصوصية</button>
-                </nav>
-
-                <!-- Hotline CTA & Mobile Button -->
-                <div class="flex items-center gap-2 sm:gap-3">
-                    <a href="tel:19081" class="hidden sm:flex items-center gap-2.5 text-white font-black px-4 py-2.5 rounded-2xl shadow-md transition transform hover:-translate-y-0.5" style="background-color: #0284c7;">
-                        <span class="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center text-sm text-white">
-                            <i class="fa-solid fa-phone"></i>
-                        </span>
-                        <div class="text-right leading-none">
-                            <span class="block text-[10px] text-white/90 font-semibold">الخط الساخن</span>
-                            <span class="text-lg tracking-wider">19081</span>
-                        </div>
-                    </a>
-                    <button onclick="toggleMobileMenu()" class="lg:hidden p-3 rounded-xl text-slate-700 hover:bg-slate-100 border border-slate-200" aria-label="القائمة">
-                        <i class="fa-solid fa-bars text-xl"></i>
-                    </button>
-                </div>
-            </div>
-        </div>
-
-        <!-- Mobile Menu -->
-        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-2 shadow-xl">
-            <button onclick="navigateTo('home'); toggleMobileMenu()" data-nav="home" class="mobile-nav-btn w-full text-right px-4 py-3 rounded-xl font-bold text-sm text-white flex items-center justify-between" style="background-color: #0284c7;">
-                <span><i class="fa-solid fa-house ml-2"></i> الرئيسية</span>
-                <i class="fa-solid fa-chevron-left text-xs"></i>
-            </button>
-            <button onclick="navigateTo('brands'); toggleMobileMenu()" data-nav="brands" class="mobile-nav-btn w-full text-right px-4 py-3 rounded-xl font-bold text-sm text-slate-700 hover:bg-slate-100 flex items-center justify-between">
-                <span><i class="fa-solid fa-gears ml-2"></i> خدمة الصيانة لكل الماركات</span>
-                <i class="fa-solid fa-chevron-left text-xs"></i>
-            </button>
-            <button onclick="navigateTo('about'); toggleMobileMenu()" data-nav="about" class="mobile-nav-btn w-full text-right px-4 py-3 rounded-xl font-bold text-sm text-slate-700 hover:bg-slate-100 flex items-center justify-between">
-                <span><i class="fa-solid fa-circle-info ml-2"></i> من نحن</span>
-                <i class="fa-solid fa-chevron-left text-xs"></i>
-            </button>
-            <button onclick="navigateTo('contact'); toggleMobileMenu()" data-nav="contact" class="mobile-nav-btn w-full text-right px-4 py-3 rounded-xl font-bold text-sm text-slate-700 hover:bg-slate-100 flex items-center justify-between">
-                <span><i class="fa-solid fa-phone-flip ml-2"></i> اتصل بنا</span>
-                <i class="fa-solid fa-chevron-left text-xs"></i>
-            </button>
-            <button onclick="navigateTo('privacy'); toggleMobileMenu()" data-nav="privacy" class="mobile-nav-btn w-full text-right px-4 py-3 rounded-xl font-bold text-sm text-slate-700 hover:bg-slate-100 flex items-center justify-between">
-                <span><i class="fa-solid fa-user-shield ml-2"></i> سياسة الخصوصية</span>
-                <i class="fa-solid fa-chevron-left text-xs"></i>
-            </button>
-            <div class="pt-2">
-                <a href="tel:19081" class="w-full flex items-center justify-center gap-2 font-black py-3.5 rounded-xl text-white shadow-md" style="background-color: #0284c7;">
-                    <i class="fa-solid fa-phone-volume"></i>
-                    <span>اتصل بالخط الساخن: 19081</span>
-                </a>
-            </div>
-        </div>
-    </header>
-
-    <!-- Custom Toast Box (No alert()) -->
-    <div id="toast-box" class="fixed top-24 left-1/2 transform -translate-x-1/2 z-50 hidden max-w-md w-[92%]">
-        <div id="toast-content" class="bg-red-600 text-white px-5 py-4 rounded-2xl shadow-2xl flex items-center gap-3 border border-white/20">
-            <i id="toast-icon" class="fa-solid fa-circle-exclamation text-2xl"></i>
-            <p id="toast-message" class="text-sm font-bold leading-relaxed"></p>
-        </div>
-    </div>
-
-    <!-- MAIN CONTENT -->
-    <main class="flex-grow">
-
-        <!-- PAGE 1: HOME -->
-        <section id="page-home" class="page-section active">
-            
-            <!-- SECTION 1: LIGHT HERO -->
-            
-                <div class="relative overflow-hidden border-b" style="background: linear-gradient(135deg, #e0f2fe 0%, #fef9c3 55%, #ffffff 100%); border-color: #bae6fd;">
-                    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16 text-center space-y-6 relative z-10">
-                        <span class="inline-flex items-center gap-2 text-xs sm:text-sm font-extrabold px-4 py-1.5 rounded-full shadow-sm border" style="background-color: #fef9c3; color: #854d0e; border-color: #bae6fd;">
-                            <i class="fa-solid fa-star"></i>
-                            <span>رعاية شاملة من الفحص وحتى الضمان</span>
-                        </span>
-                        <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black leading-tight text-slate-900">
-                            الصيانة الشاملة 19081
-                        </h1>
-                        <p class="text-lg sm:text-2xl font-bold max-w-3xl mx-auto" style="color: #0369a1;">
-                            الحل المتكامل لصيانة الثلاجات، الغسالات، الديب فريزر، التكييفات، غسالات الأطباق، السخانات والبوتاجازات
-                        </p>
-                        <p class="text-sm sm:text-base text-slate-600 max-w-2xl mx-auto leading-relaxed font-medium">
-                            تجمع الصيانة الشاملة 19081 بين الكشف الدقيق، وقطع الغيار الأصلية، والعمالة الهندسية المدربة، والضمان المعتمد في تجربة صيانة منزلية متكاملة.
-                        </p>
-                        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2">
-                            <a href="tel:19081" class="w-full sm:w-auto flex items-center justify-center gap-3 font-black text-xl px-8 py-4 rounded-2xl shadow-lg text-white transition transform hover:-translate-y-0.5" style="background-color: #0284c7;">
-                                <i class="fa-solid fa-phone-volume text-2xl animate-bounce"></i>
-                                <span>اتصل بالخط الساخن: <span class="text-2xl tracking-wider">19081</span></span>
-                            </a>
-                            <a href="https://wa.me/201102670999" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto flex items-center justify-center gap-3 bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-lg px-8 py-4 rounded-2xl shadow-lg transition transform hover:-translate-y-0.5">
-                                <i class="fa-brands fa-whatsapp text-2xl"></i>
-                                <span>واتساب مباشر</span>
-                            </a>
-                        </div>
-                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 max-w-3xl mx-auto text-xs sm:text-sm font-bold text-slate-800">
-                            <div class="bg-white/90 rounded-xl p-3 border shadow-sm" style="border-color: #bae6fd;"><i class="fa-solid fa-snowflake ml-1" style="color: #0284c7;"></i> ثلاجات وديب فريزر</div>
-                            <div class="bg-white/90 rounded-xl p-3 border shadow-sm" style="border-color: #bae6fd;"><i class="fa-solid fa-shirt ml-1" style="color: #0284c7;"></i> غسالات ملابس وأطباق</div>
-                            <div class="bg-white/90 rounded-xl p-3 border shadow-sm" style="border-color: #bae6fd;"><i class="fa-solid fa-wind ml-1" style="color: #0284c7;"></i> تكييفات سبليت ومركزي</div>
-                            <div class="bg-white/90 rounded-xl p-3 border shadow-sm" style="border-color: #bae6fd;"><i class="fa-solid fa-fire-burner ml-1" style="color: #0284c7;"></i> بوتاجازات وسخانات</div>
-                        </div>
-                    </div>
-                </div>
-
-            <!-- SECTION 2 (TOP OF PAGE): MAINTENANCE BOOKING FORM -->
-            <div id="booking-form-section" class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 -mt-6 sm:-mt-8 relative z-20 mb-14">
-                <div class="bg-white rounded-3xl shadow-xl overflow-hidden border-2" style="border-color: #bae6fd;">
-                    <div class="px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-2 border-b" style="background-color: #f0f9ff; border-color: #bae6fd;">
-                        <div class="flex items-center gap-3">
-                            <div class="w-11 h-11 rounded-2xl flex items-center justify-center text-xl text-white shadow-sm" style="background-color: #0284c7;">
-                                <i class="fa-solid fa-calendar-check"></i>
-                            </div>
-                            <div>
-                                <h2 class="text-lg sm:text-xl font-black text-slate-900">احجز خدمة الصيانة الشاملة لمنزلك</h2>
-                                <p class="text-xs text-slate-600 font-semibold">املأ بيانات جهازك وسيتم تحويل طلبك فوراً على واتساب لتأكيد موعد الزيارة</p>
-                            </div>
-                        </div>
-                        <span class="bg-white text-xs font-extrabold px-3.5 py-1.5 rounded-full border shadow-sm" style="color: #0284c7; border-color: #bae6fd;">
-                            استجابة فورية بالمنزل
-                        </span>
-                    </div>
-
-                    <form id="maintenanceForm" onsubmit="submitToWhatsApp(event)" class="p-6 sm:p-8 space-y-5 bg-white">
-                        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-                            <div>
-                                <label for="customerName" class="block text-sm font-bold text-slate-700 mb-1.5">الاسم بالكامل <span class="text-red-600">*</span></label>
-                                <div class="relative">
-                                    <span class="absolute inset-y-0 right-0 flex items-center pr-3.5 text-slate-400"><i class="fa-solid fa-user"></i></span>
-                                    <input type="text" id="customerName" required placeholder="أدخل اسمك بالكامل" class="w-full pr-10 pl-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm font-semibold focus:outline-none focus:ring-2 focus:bg-white transition">
-                                </div>
-                            </div>
-
-                            <div>
-                                <label for="customerPhone" class="block text-sm font-bold text-slate-700 mb-1.5">رقم الهاتف <span class="text-red-600">*</span></label>
-                                <div class="relative">
-                                    <span class="absolute inset-y-0 right-0 flex items-center pr-3.5 text-slate-400"><i class="fa-solid fa-mobile-screen-button"></i></span>
-                                    <input type="tel" id="customerPhone" required placeholder="مثال: 010xxxxxxxx" dir="ltr" class="w-full pr-10 pl-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm font-semibold text-right focus:outline-none focus:ring-2 focus:bg-white transition">
-                                </div>
-                            </div>
-
-                            <div>
-                                <label for="customerAddress" class="block text-sm font-bold text-slate-700 mb-1.5">العنوان / المنطقة <span class="text-red-600">*</span></label>
-                                <div class="relative">
-                                    <span class="absolute inset-y-0 right-0 flex items-center pr-3.5 text-slate-400"><i class="fa-solid fa-location-dot"></i></span>
-                                    <input type="text" id="customerAddress" required placeholder="القاهرة / الجيزة / أكتوبر / العاشر..." class="w-full pr-10 pl-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm font-semibold focus:outline-none focus:ring-2 focus:bg-white transition">
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-                            <div>
-                                <label for="applianceType" class="block text-sm font-bold text-slate-700 mb-1.5">نوع الجهاز <span class="text-red-600">*</span></label>
-                                <div class="relative">
-                                    <span class="absolute inset-y-0 right-0 flex items-center pr-3.5 text-slate-400"><i class="fa-solid fa-plug"></i></span>
-                                    <select id="applianceType" required class="w-full pr-10 pl-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm font-bold focus:outline-none focus:ring-2 focus:bg-white transition">
-                                        <option value="غسالة ملابس">غسالة ملابس</option>
-                                        <option value="ثلاجة">ثلاجة</option>
-                                        <option value="ديب فريزر">ديب فريزر</option>
-                                        <option value="تكييف">تكييف</option>
-                                        <option value="بوتاجاز / فرن">بوتاجاز / فرن</option>
-                                        <option value="سخان">سخان</option>
-                                        <option value="غسالة أطباق">غسالة أطباق</option>
-                                        <option value="ميكروويف">ميكروويف</option>
-                                        <option value="شاشة">شاشة</option>
-                                    </select>
-                                </div>
-                            </div>
-
-                            <div>
-                                <label for="applianceBrand" class="block text-sm font-bold text-slate-700 mb-1.5">ماركة الجهاز <span class="text-red-600">*</span></label>
-                                <div class="relative">
-                                    <span class="absolute inset-y-0 right-0 flex items-center pr-3.5 text-slate-400"><i class="fa-solid fa-tag"></i></span>
-                                    <input type="text" id="applianceBrand" required placeholder="اكتب ماركة الجهاز بنفسك..." class="w-full pr-10 pl-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm font-semibold focus:outline-none focus:ring-2 focus:bg-white transition">
-                                </div>
-                            </div>
-
-                            <div>
-                                <label for="faultDescription" class="block text-sm font-bold text-slate-700 mb-1.5">وصف العطل</label>
-                                <div class="relative">
-                                    <span class="absolute inset-y-0 right-0 flex items-center pr-3.5 text-slate-400"><i class="fa-solid fa-comment-medical"></i></span>
-                                    <input type="text" id="faultDescription" placeholder="مثال: لا تبرد / تسريب مياه / لا تعصر..." class="w-full pr-10 pl-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm font-semibold focus:outline-none focus:ring-2 focus:bg-white transition">
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="pt-2 flex flex-col sm:flex-row items-center justify-between gap-4">
-                            <p class="text-xs text-slate-500 flex items-center gap-1.5 font-semibold">
-                                <i class="fa-solid fa-lock text-emerald-600"></i>
-                                <span>بياناتك سرية وتستخدم فقط لتأكيد موعد زيارة الفني المختص.</span>
-                            </p>
-                            <button type="submit" class="w-full sm:w-auto flex items-center justify-center gap-3 bg-emerald-600 hover:bg-emerald-500 text-white font-black text-base sm:text-lg px-9 py-4 rounded-2xl shadow-md hover:shadow-lg transition transform hover:-translate-y-0.5 cursor-pointer">
-                                <i class="fa-brands fa-whatsapp text-2xl"></i>
-                                <span>حجز موعد عبر واتساب</span>
-                            </button>
-                        </div>
-                    </form>
-                </div>
-            </div>
-
-            <!-- SECTION 3: WHY CHOOSE US -->
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-14">
-                <div class="text-center max-w-3xl mx-auto mb-10">
-                    <span class="font-bold text-sm" style="color: #0284c7;">رعاية شاملة من الفحص وحتى الضمان</span>
-                    <h2 class="text-2xl sm:text-3xl font-black mt-1 text-slate-900">لماذا يثق العملاء في الصيانة الشاملة 19081؟</h2>
-                    <div class="w-24 h-1.5 mx-auto mt-3 rounded-full" style="background-color: #0284c7;"></div>
-                </div>
-
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                    
-                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200/80 hover:shadow-md transition">
-                        <div class="w-14 h-14 rounded-2xl flex items-center justify-center text-2xl mb-4" style="background-color: #f0f9ff; color: #0284c7;">
-                            <i class="fa-solid fa-check-double"></i>
-                        </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 mb-2">فحص شامل مع الإصلاح</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">مراجعة كاملة لكفاءة جميع أجزاء الجهاز أثناء الزيارة.</p>
-                    </div>
-                    
-                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200/80 hover:shadow-md transition">
-                        <div class="w-14 h-14 rounded-2xl flex items-center justify-center text-2xl mb-4" style="background-color: #f0f9ff; color: #0284c7;">
-                            <i class="fa-solid fa-gears"></i>
-                        </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 mb-2">قطع غيار أصلية 100%</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">نلتزم بتوفير قطع الغيار الأصلية لكل ماركة وموديل.</p>
-                    </div>
-                    
-                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200/80 hover:shadow-md transition">
-                        <div class="w-14 h-14 rounded-2xl flex items-center justify-center text-2xl mb-4" style="background-color: #f0f9ff; color: #0284c7;">
-                            <i class="fa-solid fa-user-tie"></i>
-                        </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 mb-2">خبرة هندسية متكاملة</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">مهندسون متخصصون في كافة الأجهزة المنزلية الحديثة.</p>
-                    </div>
-                    
-                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200/80 hover:shadow-md transition">
-                        <div class="w-14 h-14 rounded-2xl flex items-center justify-center text-2xl mb-4" style="background-color: #f0f9ff; color: #0284c7;">
-                            <i class="fa-solid fa-shield-halved"></i>
-                        </div>
-                        <h3 class="text-lg font-extrabold text-slate-900 mb-2">ضمان شامل ومعتمد</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">شهادة ضمان رسمية تمنحك الثقة والأمان الكامل.</p>
-                    </div>
-                    
-                </div>
-            </div>
-
-            <!-- SECTION 4: SERVICES PREVIEW -->
-            <div class="py-14 border-t border-b" style="background-color: #f0f9ff; border-color: #bae6fd;">
-                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div class="flex flex-col md:flex-row justify-between items-center mb-10 gap-4">
-                        <div class="text-center md:text-right">
-                            <span class="font-bold text-sm" style="color: #0284c7;">نغطي جميع أنواع الأجهزة المنزلية وكافة الماركات العالمية والمحلية</span>
-                            <h2 class="text-2xl sm:text-3xl font-black mt-1 text-slate-900">منظومة الخدمات الشاملة بالمركز</h2>
-                        </div>
-                        <button onclick="navigateTo('brands')" class="text-white font-bold px-6 py-3 rounded-xl shadow-sm transition flex items-center gap-2" style="background-color: #0284c7;">
-                            <span>عرض جميع الماركات</span>
-                            <i class="fa-solid fa-arrow-left"></i>
-                        </button>
-                    </div>
-
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                        <div onclick="selectApplianceAndScroll('ثلاجة')" class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md border border-slate-200/80 cursor-pointer transition group">
-                            <div class="flex items-center gap-4">
-                                <div class="w-14 h-14 rounded-2xl flex items-center justify-center text-2xl transition" style="background-color: #f0f9ff; color: #0284c7;">
-                                    <i class="fa-solid fa-snowflake"></i>
-                                </div>
-                                <div>
-                                    <h3 class="text-lg font-extrabold text-slate-900">صيانة ثلاجات</h3>
-                                    <p class="text-xs text-slate-500 mt-1">نوفروست، ديجيتال، شحن فريون، وتغيير مواتير وحساسات.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div onclick="selectApplianceAndScroll('ديب فريزر')" class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md border border-slate-200/80 cursor-pointer transition group">
-                            <div class="flex items-center gap-4">
-                                <div class="w-14 h-14 rounded-2xl flex items-center justify-center text-2xl transition" style="background-color: #f0f9ff; color: #0284c7;">
-                                    <i class="fa-solid fa-icicles"></i>
-                                </div>
-                                <div>
-                                    <h3 class="text-lg font-extrabold text-slate-900">صيانة ديب فريزر</h3>
-                                    <p class="text-xs text-slate-500 mt-1">أفقي ورأسي أدراج، حل مشاكل ضعف التجميد وتراكم الثلج.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div onclick="selectApplianceAndScroll('غسالة ملابس')" class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md border border-slate-200/80 cursor-pointer transition group">
-                            <div class="flex items-center gap-4">
-                                <div class="w-14 h-14 rounded-2xl flex items-center justify-center text-2xl transition" style="background-color: #f0f9ff; color: #0284c7;">
-                                    <i class="fa-solid fa-shirt"></i>
-                                </div>
-                                <div>
-                                    <h3 class="text-lg font-extrabold text-slate-900">صيانة غسالات ملابس</h3>
-                                    <p class="text-xs text-slate-500 mt-1">أوتوماتيك وفوق أوتوماتيك، طلمبات الصرف، الكارتات، والبلي.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div onclick="selectApplianceAndScroll('تكييف')" class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md border border-slate-200/80 cursor-pointer transition group">
-                            <div class="flex items-center gap-4">
-                                <div class="w-14 h-14 rounded-2xl flex items-center justify-center text-2xl transition" style="background-color: #f0f9ff; color: #0284c7;">
-                                    <i class="fa-solid fa-wind"></i>
-                                </div>
-                                <div>
-                                    <h3 class="text-lg font-extrabold text-slate-900">صيانة تكييفات</h3>
-                                    <p class="text-xs text-slate-500 mt-1">سبليت وشباك ومركزي، شحن فريون، وتنظيف الوحدات الداخلية.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div onclick="selectApplianceAndScroll('بوتاجاز / فرن')" class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md border border-slate-200/80 cursor-pointer transition group">
-                            <div class="flex items-center gap-4">
-                                <div class="w-14 h-14 rounded-2xl flex items-center justify-center text-2xl transition" style="background-color: #f0f9ff; color: #0284c7;">
-                                    <i class="fa-solid fa-fire-burner"></i>
-                                </div>
-                                <div>
-                                    <h3 class="text-lg font-extrabold text-slate-900">صيانة بوتاجازات وأفران</h3>
-                                    <p class="text-xs text-slate-500 mt-1">تسليك وتغيير فواني، الإشعال الذاتي، صمامات الأمان، والأفران.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div onclick="selectApplianceAndScroll('سخان')" class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md border border-slate-200/80 cursor-pointer transition group">
-                            <div class="flex items-center gap-4">
-                                <div class="w-14 h-14 rounded-2xl flex items-center justify-center text-2xl transition" style="background-color: #f0f9ff; color: #0284c7;">
-                                    <i class="fa-solid fa-temperature-arrow-up"></i>
-                                </div>
-                                <div>
-                                    <h3 class="text-lg font-extrabold text-slate-900">صيانة سخانات</h3>
-                                    <p class="text-xs text-slate-500 mt-1">غاز وكهرباء، تغيير رداخ وسويتش وهيتر وثرموستات بقطع أصلية.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- SECTION 5: HOW IT WORKS STEPS -->
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-                <div class="text-center max-w-2xl mx-auto mb-10">
-                    <h2 class="text-2xl sm:text-3xl font-black text-slate-900">خطوات طلب الصيانة في الصيانة الشاملة 19081</h2>
-                    <p class="text-sm text-slate-500 mt-2">ثلاث خطوات بسيطة تفصلك عن عودة جهازك للعمل بكفاءة تامة</p>
-                </div>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm text-center space-y-3">
-                        <span class="w-11 h-11 mx-auto rounded-full text-white font-black text-lg flex items-center justify-center" style="background-color: #0284c7;">1</span>
-                        <h3 class="font-extrabold text-lg text-slate-900">تسجيل البلاغ</h3>
-                        <p class="text-xs sm:text-sm text-slate-600">املأ نموذج الحجز بالأعلى أو اتصل على الخط الساخن 19081.</p>
-                    </div>
-                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm text-center space-y-3">
-                        <span class="w-11 h-11 mx-auto rounded-full text-white font-black text-lg flex items-center justify-center" style="background-color: #0284c7;">2</span>
-                        <h3 class="font-extrabold text-lg text-slate-900">وصول الفني للمنزل</h3>
-                        <p class="text-xs sm:text-sm text-slate-600">يتوجه إليك المهندس المختص مزوداً بأجهزة الفحص وقطع الغيار الأصلية.</p>
-                    </div>
-                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm text-center space-y-3">
-                        <span class="w-11 h-11 mx-auto rounded-full text-white font-black text-lg flex items-center justify-center" style="background-color: #0284c7;">3</span>
-                        <h3 class="font-extrabold text-lg text-slate-900">الإصلاح واستلام الضمان</h3>
-                        <p class="text-xs sm:text-sm text-slate-600">إتمام الإصلاح بالمنزل وتجربة الجهاز واستلام شهادة الضمان المعتمدة.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- PAGE 2: ALL BRANDS -->
-        <section id="page-brands" class="page-section">
-            <div class="py-12 px-4 border-b" style="background: linear-gradient(135deg, #e0f2fe 0%, #fef9c3 55%, #ffffff 100%); border-color: #bae6fd;">
-                <div class="max-w-7xl mx-auto text-center space-y-3">
-                    <h2 class="text-2xl sm:text-4xl font-black text-slate-900">خدمة الصيانة لكل الماركات</h2>
-                    <p class="text-slate-700 max-w-3xl mx-auto text-sm sm:text-base font-medium">
-                        توفر الصيانة الشاملة 19081 خدمة متكاملة تشمل الفحص الوقائي والإصلاح الفوري وقطع الغيار الأصلية لجميع الماركات.
-                    </p>
-                </div>
-            </div>
-
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-                <div id="brands-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
-            </div>
-        </section>
-
-        <!-- PAGE 3: ABOUT US -->
-        <section id="page-about" class="page-section">
-            <div class="py-12 px-4 border-b" style="background: linear-gradient(135deg, #e0f2fe 0%, #fef9c3 55%, #ffffff 100%); border-color: #bae6fd;">
-                <div class="max-w-7xl mx-auto text-center space-y-3">
-                    <h2 class="text-2xl sm:text-4xl font-black text-slate-900">من نحن</h2>
-                    <p class="text-slate-700 max-w-2xl mx-auto text-sm sm:text-base font-medium">
-                        تعرف على الصيانة الشاملة 19081، معايير الجودة لدينا، وضمان الصيانة المعتمد.
-                    </p>
-                </div>
-            </div>
-
-            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-8">
-                <div class="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-slate-200 space-y-6">
-                    <div class="flex items-center gap-3" style="color: #0284c7;">
-                        <i class="fa-solid fa-building-shield text-3xl"></i>
-                        <h3 class="text-2xl font-black text-slate-900">مفهوم الصيانة الشاملة 19081</h3>
-                    </div>
-                    <p class="text-slate-700 leading-relaxed text-base sm:text-lg">نقدم في الصيانة الشاملة 19081 خدمة لا تقتصر فقط على إصلاح العطل الحالي، بل تشمل فحصاً وقائياً شاملاً لأجزاء الجهاز لضمان عمله بكفاءة مستمرة.</p>
-                    <p class="text-slate-700 leading-relaxed text-base">نخدم عملاءنا في القاهرة والجيزة و6 أكتوبر والعاشر من رمضان والعبور بأعلى مستويات الاحترافية والضمان المعتمد.</p>
-                </div>
-
-                <!-- Mandatory Independent Service Center Disclaimer -->
-                <div class="bg-amber-50 border-r-4 border-amber-500 rounded-2xl p-6 sm:p-8 shadow-sm border border-amber-200/70">
-                    <div class="flex items-start gap-4">
-                        <div class="w-12 h-12 rounded-xl bg-amber-500 text-slate-900 flex items-center justify-center text-2xl shrink-0 mt-1">
-                            <i class="fa-solid fa-scale-balanced"></i>
-                        </div>
-                        <div class="space-y-2">
-                            <h4 class="text-lg font-black text-amber-950">تنويه وإخلاء مسؤولية هام (مركز صيانة مستقل)</h4>
-                            <p class="text-sm sm:text-base text-amber-900 leading-relaxed font-semibold">
-                                نحن مركز صيانة مستقل متخصص لصيانة جميع الأجهزة المنزلية خارج الضمان ولسنا توكيلاً حصرياً أو رسمياً لأي شركة مصنعة، وجميع الأسماء والعلامات التجارية المذكورة في الموقع هي ملك لأصحابها وتستخدم بغرض التوضيح فقط وتحديد أنواع الأجهزة التي نقدم لها خدمات الصيانة والإصلاح.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- PAGE 4: CONTACT US -->
-        <section id="page-contact" class="page-section">
-            <div class="py-12 px-4 border-b" style="background: linear-gradient(135deg, #e0f2fe 0%, #fef9c3 55%, #ffffff 100%); border-color: #bae6fd;">
-                <div class="max-w-7xl mx-auto text-center space-y-3">
-                    <h2 class="text-2xl sm:text-4xl font-black text-slate-900">اتصل بنا</h2>
-                    <p class="text-slate-700 max-w-2xl mx-auto text-sm sm:text-base font-medium">
-                        فريق خدمة عملاء الصيانة الشاملة 19081 جاهز للرد على اتصالاتكم وحجز مواعيد الصيانة على مدار الساعة.
-                    </p>
-                </div>
-            </div>
-
-            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-10">
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <div class="bg-white rounded-3xl p-8 shadow-sm border-2 flex flex-col justify-between" style="border-color: #bae6fd;">
-                        <div>
-                            <span class="inline-block text-xs font-extrabold px-3.5 py-1 rounded-full mb-4" style="background-color: #f0f9ff; color: #0284c7;">الخط الساخن الموحد</span>
-                            <h3 class="text-2xl font-black text-slate-900 mb-2">اتصل الآن لطلب الصيانة الفورية</h3>
-                            <p class="text-slate-600 text-sm mb-6">متاح طوال أيام الأسبوع لتلقي البلاغات وتوجيه أقرب سيارة صيانة لمنزلك.</p>
-                        </div>
-                        <a href="tel:19081" class="font-black text-3xl sm:text-4xl py-4 px-6 rounded-2xl text-center text-white shadow-md transition flex items-center justify-center gap-3" style="background-color: #0284c7;">
-                            <i class="fa-solid fa-phone-volume"></i>
-                            <span class="tracking-wider">19081</span>
-                        </a>
-                    </div>
-
-                    <div class="bg-emerald-50/70 rounded-3xl p-8 shadow-sm border-2 border-emerald-200 flex flex-col justify-between">
-                        <div>
-                            <span class="inline-block bg-emerald-100 text-emerald-800 text-xs font-extrabold px-3.5 py-1 rounded-full mb-4">خدمة العملاء عبر واتساب</span>
-                            <h3 class="text-2xl font-black text-slate-900 mb-2">تواصل معنا عبر الواتساب</h3>
-                            <p class="text-slate-600 text-sm mb-6">أرسل بيانات جهازك أو صورة العطل وسيقوم فريق الدعم الفني بالرد عليك فوراً.</p>
-                        </div>
-                        <a href="https://wa.me/201102670999" target="_blank" rel="noopener noreferrer" class="bg-emerald-600 hover:bg-emerald-500 text-white font-black text-2xl sm:text-3xl py-4 px-6 rounded-2xl text-center shadow-md transition flex items-center justify-center gap-3">
-                            <i class="fa-brands fa-whatsapp text-3xl"></i>
-                            <span dir="ltr">01102670999</span>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Direct Mobile Numbers -->
-                <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-200">
-                    <h3 class="text-xl font-black text-slate-900 mb-6 flex items-center gap-2">
-                        <i class="fa-solid fa-mobile-retro" style="color: #0284c7;"></i>
-                        <span>أرقام الموبايل المباشرة لخدمة العملاء</span>
-                    </h3>
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-                        <a href="tel:01035703366" class="flex items-center justify-between p-4 rounded-2xl bg-slate-50 hover:bg-slate-900 hover:text-white border border-slate-200 transition group">
-                            <div class="flex items-center gap-3">
-                                <span class="w-10 h-10 rounded-xl flex items-center justify-center" style="background-color: #f0f9ff; color: #0284c7;"><i class="fa-solid fa-phone"></i></span>
-                                <span class="font-extrabold text-base" dir="ltr">01035703366</span>
-                            </div>
-                            <span class="text-xs font-bold opacity-75">اتصال</span>
-                        </a>
-                        <a href="tel:01226439866" class="flex items-center justify-between p-4 rounded-2xl bg-slate-50 hover:bg-slate-900 hover:text-white border border-slate-200 transition group">
-                            <div class="flex items-center gap-3">
-                                <span class="w-10 h-10 rounded-xl flex items-center justify-center" style="background-color: #f0f9ff; color: #0284c7;"><i class="fa-solid fa-phone"></i></span>
-                                <span class="font-extrabold text-base" dir="ltr">01226439866</span>
-                            </div>
-                            <span class="text-xs font-bold opacity-75">اتصال</span>
-                        </a>
-                        <a href="tel:01227435877" class="flex items-center justify-between p-4 rounded-2xl bg-slate-50 hover:bg-slate-900 hover:text-white border border-slate-200 transition group">
-                            <div class="flex items-center gap-3">
-                                <span class="w-10 h-10 rounded-xl flex items-center justify-center" style="background-color: #f0f9ff; color: #0284c7;"><i class="fa-solid fa-phone"></i></span>
-                                <span class="font-extrabold text-base" dir="ltr">01227435877</span>
-                            </div>
-                            <span class="text-xs font-bold opacity-75">اتصال</span>
-                        </a>
-                        <a href="tel:01035604477" class="flex items-center justify-between p-4 rounded-2xl bg-slate-50 hover:bg-slate-900 hover:text-white border border-slate-200 transition group">
-                            <div class="flex items-center gap-3">
-                                <span class="w-10 h-10 rounded-xl flex items-center justify-center" style="background-color: #f0f9ff; color: #0284c7;"><i class="fa-solid fa-phone"></i></span>
-                                <span class="font-extrabold text-base" dir="ltr">01035604477</span>
-                            </div>
-                            <span class="text-xs font-bold opacity-75">اتصال</span>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- PAGE 5: PRIVACY POLICY -->
-        <section id="page-privacy" class="page-section">
-            <div class="py-12 px-4 border-b" style="background: linear-gradient(135deg, #e0f2fe 0%, #fef9c3 55%, #ffffff 100%); border-color: #bae6fd;">
-                <div class="max-w-7xl mx-auto text-center space-y-3">
-                    <h2 class="text-2xl sm:text-4xl font-black text-slate-900">سياسة الخصوصية</h2>
-                    <p class="text-slate-700 max-w-2xl mx-auto text-sm sm:text-base font-medium">
-                        نلتزم في الصيانة الشاملة 19081 بحماية خصوصية بيانات عملائنا وسريتها التامة.
-                    </p>
-                </div>
-            </div>
-
-            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-                <div class="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-slate-200 space-y-6 text-slate-700 leading-relaxed">
-                    <div class="space-y-2">
-                        <h3 class="text-xl font-black" style="color: #0284c7;">1. الالتزام بالخصوصية وحماية البيانات</h3>
-                        <p class="text-sm sm:text-base">تحترم إدارة <strong>الصيانة الشاملة 19081</strong> خصوصية جميع زوار الموقع والعملاء الذين يطلبون خدمات الصيانة المنزلية، وتتعهد بالحفاظ التام على سرية كافة البيانات المقدمة عبر نموذج الحجز والواتساب.</p>
-                    </div>
-                    <div class="space-y-2">
-                        <h3 class="text-xl font-black" style="color: #0284c7;">2. البيانات التي يتم استخدامها</h3>
-                        <ul class="list-disc list-inside space-y-1 text-sm sm:text-base pr-4 text-slate-600">
-                            <li>الاسم بالكامل لتسجيل طلب الصيانة وتأكيد الحجز.</li>
-                            <li>رقم الهاتف للتواصل وتحديد موعد زيارة الفني المختص.</li>
-                            <li>العنوان والمحافظة لتوجيه أقرب سيارة صيانة لمنزلك.</li>
-                            <li>نوع الجهاز والماركة ووصف العطل لتجهيز قطع الغيار الأصلية المناسبة.</li>
-                        </ul>
-                    </div>
-                    <div class="space-y-2">
-                        <h3 class="text-xl font-black" style="color: #0284c7;">3. عدم استخدام ملفات تعريف الارتباط التتبعية (Cookies)</h3>
-                        <p class="text-sm sm:text-base">لا يستخدم هذا الموقع ملفات تعريف الارتباط التتبعية (Tracking Cookies) أو أي أدوات لتتبع نشاط الزوار لأغراض إعلانية، ولا نقوم بمشاركة بيانات العملاء مع أي أطراف خارجية تحت أي ظرف.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- LIGHT FOOTER -->
-    <footer class="bg-white text-slate-700 pt-14 pb-24 sm:pb-12 border-t-4" style="border-color: #0284c7;">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-slate-200">
-                <div class="space-y-4">
-                    <h3 class="text-lg font-black text-slate-900">الصيانة الشاملة 19081</h3>
-                    <p class="text-sm text-slate-600 leading-relaxed">تجمع الصيانة الشاملة 19081 بين الكشف الدقيق، وقطع الغيار الأصلية، والعمالة الهندسية المدربة، والضمان المعتمد في تجربة صيانة منزلية متكاملة.</p>
-                    <a href="tel:19081" class="inline-flex items-center gap-2 font-black px-5 py-2.5 rounded-xl text-white shadow-sm transition" style="background-color: #0284c7;">
-                        <i class="fa-solid fa-phone-volume"></i>
-                        <span>الخط الساخن: 19081</span>
-                    </a>
-                </div>
-
-                <div>
-                    <h4 class="text-slate-900 font-extrabold text-base mb-4 border-r-4 pr-3" style="border-color: #0284c7;">روابط سريعة</h4>
-                    <ul class="space-y-2.5 text-sm font-semibold">
-                        <li><button onclick="navigateTo('home')" class="hover:underline transition">الرئيسية</button></li>
-                        <li><button onclick="navigateTo('brands')" class="hover:underline transition">خدمة الصيانة لكل الماركات</button></li>
-                        <li><button onclick="navigateTo('about')" class="hover:underline transition">من نحن</button></li>
-                        <li><button onclick="navigateTo('contact')" class="hover:underline transition">اتصل بنا</button></li>
-                        <li><button onclick="navigateTo('privacy')" class="hover:underline transition">سياسة الخصوصية</button></li>
-                    </ul>
-                </div>
-
-                <div>
-                    <h4 class="text-slate-900 font-extrabold text-base mb-4 border-r-4 pr-3" style="border-color: #0284c7;">خدمات الصيانة</h4>
-                    <ul class="space-y-2.5 text-sm text-slate-600 font-semibold">
-                        <li onclick="selectApplianceAndScroll('ثلاجة')" class="hover:text-slate-900 cursor-pointer">صيانة ثلاجات وديب فريزر</li>
-                        <li onclick="selectApplianceAndScroll('غسالة ملابس')" class="hover:text-slate-900 cursor-pointer">صيانة غسالات ملابس وأطباق</li>
-                        <li onclick="selectApplianceAndScroll('تكييف')" class="hover:text-slate-900 cursor-pointer">صيانة تكييفات سبليت ومركزي</li>
-                        <li onclick="selectApplianceAndScroll('بوتاجاز / فرن')" class="hover:text-slate-900 cursor-pointer">صيانة بوتاجازات وسخانات</li>
-                    </ul>
-                </div>
-
-                <div>
-                    <h4 class="text-slate-900 font-extrabold text-base mb-4 border-r-4 pr-3" style="border-color: #0284c7;">أرقام التواصل</h4>
-                    <ul class="space-y-2.5 text-sm">
-                        <li><a href="tel:19081" class="font-black hover:underline flex items-center gap-2" style="color: #0284c7;"><i class="fa-solid fa-headset"></i> الخط الساخن: 19081</a></li>
-                        <li><a href="https://wa.me/201102670999" target="_blank" rel="noopener noreferrer" class="text-emerald-600 font-black hover:underline flex items-center gap-2"><i class="fa-brands fa-whatsapp text-base"></i> واتساب: <span dir="ltr">01102670999</span></a></li>
-                        <li class="grid grid-cols-2 gap-1.5 text-xs font-bold text-slate-800 pt-1">
-                            <a href="tel:01035703366" class="bg-slate-100 hover:bg-slate-200 px-2.5 py-1.5 rounded-lg text-center border border-slate-200" dir="ltr">01035703366</a>
-                            <a href="tel:01226439866" class="bg-slate-100 hover:bg-slate-200 px-2.5 py-1.5 rounded-lg text-center border border-slate-200" dir="ltr">01226439866</a>
-                            <a href="tel:01227435877" class="bg-slate-100 hover:bg-slate-200 px-2.5 py-1.5 rounded-lg text-center border border-slate-200" dir="ltr">01227435877</a>
-                            <a href="tel:01035604477" class="bg-slate-100 hover:bg-slate-200 px-2.5 py-1.5 rounded-lg text-center border border-slate-200" dir="ltr">01035604477</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="pt-6 text-center space-y-3">
-                <p class="text-xs text-slate-600 max-w-4xl mx-auto leading-relaxed p-3.5 rounded-xl border" style="background-color: #f0f9ff; border-color: #bae6fd;">
-                    <strong>تنويه:</strong> الصيانة الشاملة 19081 هو مركز صيانة مستقل متخصص لصيانة جميع الأجهزة المنزلية خارج الضمان ولسنا توكيلاً رسمياً لأي شركة مصنعة، وجميع الأسماء والعلامات التجارية المذكورة هي ملك لأصحابها وتستخدم بغرض التوضيح فقط.
-                </p>
-                <p class="text-xs text-slate-500 font-semibold">© <span id="currentYear"></span> الصيانة الشاملة 19081. جميع الحقوق محفوظة.</p>
-            </div>
-        </div>
-    </footer>
-
-    <!-- FLOATING ACTION BUTTONS -->
-    <div class="fixed bottom-4 left-4 right-4 sm:left-6 sm:right-6 z-50 flex justify-between items-center pointer-events-none">
-        <a href="tel:19081" aria-label="اتصل بالخط الساخن 19081" class="pointer-events-auto flex items-center gap-2.5 text-white font-black px-5 py-3.5 sm:px-6 sm:py-4 rounded-full shadow-xl border-2 border-white transition transform hover:scale-105" style="background-color: #0284c7;">
-            <span class="w-9 h-9 rounded-full bg-white/20 flex items-center justify-center animate-pulse">
-                <i class="fa-solid fa-phone-volume text-base"></i>
+  <!-- Main Sticky Navigation Header (No Cart / No Prices / Ultra-Prominent Hotline 19081) -->
+  <header class="sticky top-0 z-40 bg-alabaster/95 backdrop-blur-md border-b border-stonewarm shadow-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20 gap-3">
+        <!-- Brand Identity: k service 1 -->
+        <button onclick="navigateTo('home')" class="flex items-center space-x-3 text-left group focus:outline-none shrink-0">
+          <div class="w-11 h-11 rounded-2xl bg-obsidian text-champagne border border-champagne/40 flex items-center justify-center shadow-sm group-hover:bg-graphite transition">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="4" />
+              <path d="M8 8v8M8 12l4.5-4M8 12l4.5 4M16.5 8v8" />
+            </svg>
+          </div>
+          <div>
+            <span class="font-display text-lg sm:text-2xl font-extrabold tracking-tight text-obsidian block leading-none">
+              k service <span class="text-champagne">1</span>
             </span>
-            <span class="text-sm sm:text-base">اتصل <span class="text-lg sm:text-xl tracking-wider">19081</span></span>
-        </a>
+            <span class="text-[10px] uppercase tracking-[0.22em] text-stone-500 font-semibold block mt-1">
+              Home Appliances Egypt
+            </span>
+          </div>
+        </button>
 
-        <a href="https://wa.me/201102670999" target="_blank" rel="noopener noreferrer" aria-label="تواصل عبر واتساب" class="pointer-events-auto whatsapp-pulse flex items-center gap-2.5 bg-emerald-600 hover:bg-emerald-500 text-white font-black px-5 py-3.5 sm:px-6 sm:py-4 rounded-full shadow-xl border-2 border-white transition transform hover:scale-105">
-            <i class="fa-brands fa-whatsapp text-2xl sm:text-3xl"></i>
-            <span class="text-sm sm:text-base">واتساب</span>
-        </a>
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden xl:flex items-center space-x-1">
+          <button onclick="navigateTo('home')" data-nav="home" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition">Home</button>
+          <button onclick="navigateTo('refrigerators')" data-nav="refrigerators" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition">Refrigerators</button>
+          <button onclick="navigateTo('freezers')" data-nav="freezers" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition">Deep Freezers</button>
+          <button onclick="navigateTo('washers')" data-nav="washers" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition">Washing Machines</button>
+          <button onclick="navigateTo('guides')" data-nav="guides" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition">Buying Guides</button>
+          <button onclick="navigateTo('about')" data-nav="about" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition">About &amp; Contact</button>
+          <button onclick="navigateTo('legal')" data-nav="legal" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition">Privacy &amp; Terms</button>
+        </nav>
+
+        <!-- Ultra-Prominent Header Hotline 19081 Pill + Mobile Menu Button -->
+        <div class="flex items-center space-x-2.5 shrink-0">
+          <a href="tel:19081" class="pulse-hotline inline-flex items-center space-x-2.5 px-4 sm:px-5 py-2.5 rounded-2xl bg-hotline hover:bg-hotlinedark text-white border border-amber-300/40 shadow-md transition">
+            <div class="w-8 h-8 rounded-xl bg-white/15 text-amber-200 flex items-center justify-center shrink-0">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div class="text-left leading-tight">
+              <span class="block text-[10px] uppercase tracking-wider font-bold text-amber-200">Egypt Hotline</span>
+              <span class="font-mono tabular-nums text-lg sm:text-xl font-extrabold tracking-tight block text-white">19081</span>
+            </div>
+          </a>
+
+          <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Toggle Navigation" class="xl:hidden p-3 rounded-2xl border border-stonewarm bg-white text-obsidian hover:bg-stone-100 transition">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
     </div>
 
-    <script>
-        document.getElementById('currentYear').textContent = new Date().getFullYear();
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden xl:hidden bg-white border-b border-stonewarm px-4 pt-2 pb-6 space-y-1 shadow-xl">
+      <button onclick="navigateTo('home'); toggleMobileMenu()" data-nav="home" class="mobile-nav-link block w-full text-left px-4 py-3 rounded-xl text-sm font-semibold">Home</button>
+      <button onclick="navigateTo('refrigerators'); toggleMobileMenu()" data-nav="refrigerators" class="mobile-nav-link block w-full text-left px-4 py-3 rounded-xl text-sm font-semibold">Refrigerators</button>
+      <button onclick="navigateTo('freezers'); toggleMobileMenu()" data-nav="freezers" class="mobile-nav-link block w-full text-left px-4 py-3 rounded-xl text-sm font-semibold">Deep Freezers</button>
+      <button onclick="navigateTo('washers'); toggleMobileMenu()" data-nav="washers" class="mobile-nav-link block w-full text-left px-4 py-3 rounded-xl text-sm font-semibold">Washing Machines</button>
+      <button onclick="navigateTo('guides'); toggleMobileMenu()" data-nav="guides" class="mobile-nav-link block w-full text-left px-4 py-3 rounded-xl text-sm font-semibold">Buying Guides</button>
+      <button onclick="navigateTo('about'); toggleMobileMenu()" data-nav="about" class="mobile-nav-link block w-full text-left px-4 py-3 rounded-xl text-sm font-semibold">About &amp; Contact</button>
+      <button onclick="navigateTo('legal'); toggleMobileMenu()" data-nav="legal" class="mobile-nav-link block w-full text-left px-4 py-3 rounded-xl text-sm font-semibold">Privacy Policy &amp; Terms</button>
 
-        const brandsData = [
-            { name: 'كريازي', en: 'Kiriazi', desc: 'صيانة متخصصة لثلاجات وديب فريزر وغسالات كريازي بقطع غيار أصلية وضمان.', icon: 'fa-snowflake' },
-            { name: 'توشيبا', en: 'Toshiba', desc: 'إصلاح فوري لثلاجات وغسالات وسخانات توشيبا بالمنزل في القاهرة والجيزة.', icon: 'fa-gears' },
-            { name: 'وايت بوينت', en: 'White Point', desc: 'خبراء صيانة غسالات الأطباق والملابس وثلاجات وديب فريزر وايت بوينت.', icon: 'fa-shirt' },
-            { name: 'وايت ويل', en: 'White Whale', desc: 'صيانة شاملة لكافة موديلات ثلاجات وغسالات وبوتاجازات وايت ويل.', icon: 'fa-screwdriver-wrench' },
-            { name: 'شارب', en: 'Sharp', desc: 'صيانة ثلاجات ديجيتال وإنفرتر وتكييفات وغسالات شارب بأحدث أجهزة الفحص.', icon: 'fa-microchip' },
-            { name: 'الكتروستار', en: 'Electrostar', desc: 'إصلاح ثلاجات وديب فريزر وغسالات وسخانات الكتروستار بالمنزل.', icon: 'fa-icicles' },
-            { name: 'يونيفرسال', en: 'Universal', desc: 'صيانة سريعة لبوتاجازات وسخانات وغسالات يونيفرسال بقطع غيار أصلية.', icon: 'fa-fire-burner' },
-            { name: 'فريش', en: 'Fresh', desc: 'إصلاح بوتاجازات وسخانات وتكييفات وغسالات وثلاجات فريش بضمان معتمد.', icon: 'fa-temperature-arrow-up' },
-            { name: 'يونيون اير', en: 'Unionaire', desc: 'صيانة تكييفات وبوتاجازات وثلاجات وديب فريزر وغسالات يونيون اير بالمنزل.', icon: 'fa-fan' },
-            { name: 'سيمنس', en: 'Siemens', desc: 'صيانة احترافية لأجهزة سيمنس الألمانية (غسالات أطباق وملابس وثلاجات).', icon: 'fa-award' },
-            { name: 'جولدي', en: 'Goldi', desc: 'صيانة متكاملة لأجهزة جولدي المنزلية (ثلاجات، غسالات، بوتاجازات، سخانات).', icon: 'fa-house-circle-check' },
-            { name: 'كاريير', en: 'Carrier', desc: 'صيانة وشحن فريون وتنظيف تكييفات كاريير سبليت ومركزي بقطع غيار أصلية.', icon: 'fa-wind' }
-        ];
+      <div class="pt-3 mt-2 border-t border-stonewarm grid grid-cols-2 gap-2">
+        <a href="tel:19081" class="flex items-center justify-center py-3 rounded-xl bg-hotline text-white font-mono tabular-nums text-xs font-extrabold">
+          HOTLINE: 19081
+        </a>
+        <a href="https://wa.me/201102670999" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center py-3 rounded-xl bg-emeraldwa text-white tabular-nums text-xs font-bold">
+          WhatsApp: 01102670999
+        </a>
+      </div>
+    </div>
+  </header>
 
-        function renderBrands() {
-            const grid = document.getElementById('brands-grid');
-            if (!grid) return;
-            grid.innerHTML = brandsData.map(brand => `
-                <div class="bg-white rounded-3xl p-6 shadow-sm hover:shadow-lg border border-slate-200 flex flex-col justify-between transition transform hover:-translate-y-1">
-                    <div>
-                        <div class="flex items-center justify-between mb-4">
-                            <div class="w-14 h-14 rounded-2xl flex items-center justify-center text-2xl" style="background-color: #f0f9ff; color: #0284c7;">
-                                <i class="fa-solid ${brand.icon}"></i>
-                            </div>
-                            <span class="text-xs font-extrabold uppercase tracking-wider bg-slate-100 text-slate-600 px-3 py-1 rounded-full">${brand.en}</span>
-                        </div>
-                        <h3 class="text-xl font-black text-slate-900 mb-2">صيانة ${brand.name}</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed mb-6">${brand.desc}</p>
-                    </div>
-                    <button onclick="selectBrandAndBook('${brand.name}')" class="w-full py-3 px-4 rounded-xl text-white font-bold text-sm transition flex items-center justify-center gap-2 shadow-sm cursor-pointer" style="background-color: #0284c7;">
-                        <i class="fa-solid fa-calendar-check"></i>
-                        <span>طلب صيانة ${brand.name}</span>
-                    </button>
+  <!-- Google AdSense Compliant Banner Slot (Clearly Labeled & Separated) -->
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 w-full">
+    <div class="bg-white border border-stonewarm rounded-2xl p-2.5 text-center">
+      <span class="block text-[10px] uppercase tracking-[0.22em] text-stone-400 mb-1">Advertisement</span>
+      <div class="max-w-3xl mx-auto h-16 sm:h-20 rounded-xl bg-alabaster border border-dashed border-stone-300 flex flex-col items-center justify-center px-4">
+        <p class="text-xs font-medium text-stone-600">Google AdSense Responsive Display Slot (728x90)</p>
+        <p class="text-[11px] text-stone-400">Non-intrusive placement clearly separated from navigation controls</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT VIEWS -->
+  <main id="main-content" class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 w-full">
+
+    <!-- ===================================================================
+         VIEW 1: HOME PAGE (Asymmetric Split-Screen Architectural Hero)
+    ==================================================================== -->
+    <section id="view-home" class="app-view view-transition space-y-16">
+
+      <!-- Asymmetric Split-Screen Architectural Hero -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+        <!-- Left 7 Columns: Obsidian Charcoal & Brushed Champagne Editorial Hero -->
+        <div class="lg:col-span-7 bg-obsidian text-alabaster rounded-3xl p-8 sm:p-12 flex flex-col justify-between shadow-xl border border-white/10 relative overflow-hidden">
+          <div class="space-y-6 relative z-10">
+            <div class="inline-flex items-center space-x-2.5 bg-white/5 px-4 py-1.5 rounded-full border border-champagne/40">
+              <span class="w-2 h-2 rounded-full bg-champagne"></span>
+              <span class="text-xs font-semibold tracking-wider uppercase text-champagnelight">
+                k service 1 • Official Showroom Showcase Egypt
+              </span>
+            </div>
+
+            <h1 class="font-display text-3xl sm:text-5xl font-extrabold leading-tight tracking-tight">
+              Architectural Cooling &amp; Laundry Precision for <span class="text-champagnelight">Modern Egyptian Homes.</span>
+            </h1>
+
+            <p class="text-stone-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+              Explore the complete specification catalog of new <strong>No-Frost Multi-Door Refrigerators</strong>, <strong>Vertical &amp; Chest Deep Freezers</strong>, and <strong>Direct Drive Inverter Washing Machines</strong> at <strong>k service 1</strong>.
+            </p>
+          </div>
+
+          <!-- Large 19081 Hotline Call Card & Direct Phone Numbers -->
+          <div class="mt-8 pt-6 border-t border-white/10 space-y-4 relative z-10">
+            <div class="bg-graphite border border-champagne/40 rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div class="flex items-center space-x-4">
+                <div class="w-13 h-13 p-3 rounded-2xl bg-hotline text-white flex items-center justify-center shrink-0 shadow-md">
+                  <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
                 </div>
-            `).join('');
+                <div>
+                  <span class="block text-[11px] uppercase tracking-widest text-champagnelight font-bold">Unified Egypt Hotline</span>
+                  <a href="tel:19081" class="font-mono tabular-nums text-3xl sm:text-4xl font-extrabold text-white hover:text-champagnelight transition">19081</a>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-2.5">
+                <a href="tel:19081" class="px-5 py-3 rounded-xl bg-hotline hover:bg-hotlinedark text-white font-bold text-sm transition shadow-sm">
+                  Call 19081
+                </a>
+                <a href="https://wa.me/201102670999?text=Hello%20k%20service%201%2C%20I%20would%20like%20to%20inquire%20about%20your%20home%20appliances." target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-emeraldwa hover:bg-emerald-800 text-white font-bold text-sm transition shadow-sm">
+                  WhatsApp: 01102670999
+                </a>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 text-xs text-stone-300">
+              <span class="font-semibold text-champagnelight">Direct Showroom Lines:</span>
+              <a href="tel:01226439866" class="font-mono tabular-nums px-3 py-1.5 rounded-xl bg-white/5 hover:bg-champagne hover:text-obsidian border border-white/10 text-white transition">01226439866</a>
+              <a href="tel:01227435877" class="font-mono tabular-nums px-3 py-1.5 rounded-xl bg-white/5 hover:bg-champagne hover:text-obsidian border border-white/10 text-white transition">01227435877</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 5 Columns: Horizontal Category Tabs & Interactive Specification Preview -->
+        <div class="lg:col-span-5 bg-white rounded-3xl p-6 sm:p-8 border border-stonewarm shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-bold uppercase tracking-widest text-amberdeep">Catalog Showcase</span>
+              <span class="font-mono tabular-nums text-xs text-stone-400">2026 Collection</span>
+            </div>
+
+            <!-- Horizontal Category Tabs -->
+            <div class="grid grid-cols-3 gap-1.5 bg-alabaster p-1.5 rounded-2xl border border-stonewarm mb-6">
+              <button onclick="switchHeroTab('fridge')" id="hero-tab-fridge" class="hero-tab-btn py-2.5 px-2 rounded-xl text-xs font-bold bg-obsidian text-champagnelight transition">
+                Refrigerators
+              </button>
+              <button onclick="switchHeroTab('freezer')" id="hero-tab-freezer" class="hero-tab-btn py-2.5 px-2 rounded-xl text-xs font-bold text-stone-700 hover:text-obsidian transition">
+                Deep Freezers
+              </button>
+              <button onclick="switchHeroTab('washer')" id="hero-tab-washer" class="hero-tab-btn py-2.5 px-2 rounded-xl text-xs font-bold text-stone-700 hover:text-obsidian transition">
+                Washers
+              </button>
+            </div>
+
+            <!-- Dynamic Specification Panel -->
+            <div id="hero-tab-panel" class="space-y-4">
+              <!-- Populated on load -->
+            </div>
+          </div>
+
+          <div class="pt-5 mt-5 border-t border-stonewarm flex items-center justify-between gap-3">
+            <div>
+              <span class="block text-[10px] uppercase tracking-wider text-stone-400 font-semibold">Showroom Inquiry</span>
+              <a href="tel:19081" class="font-mono tabular-nums text-base font-extrabold text-hotline hover:underline">Dial 19081</a>
+            </div>
+            <button id="hero-tab-cta" onclick="navigateTo('refrigerators')" class="px-4 py-2.5 rounded-xl bg-obsidian hover:bg-champagne hover:text-obsidian text-white text-xs font-bold transition">
+              Explore All Models &rarr;
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 Architectural Category Showcase Cards -->
+      <div>
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-amberdeep">k service 1 Collection</span>
+            <h2 class="font-display text-2xl sm:text-4xl font-extrabold text-obsidian mt-1">Browse Appliance Divisions</h2>
+          </div>
+          <p class="text-sm text-stone-600 max-w-md">
+            Inspect full technical dimensions, net liter capacities, and tropical climate ratings across our three core divisions.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Refrigerators Division -->
+          <div class="bg-white rounded-3xl p-7 border border-stonewarm shadow-xs hover:shadow-xl transition flex flex-col justify-between space-y-6">
+            <div class="space-y-3">
+              <div class="w-12 h-12 rounded-2xl bg-obsidian text-champagne flex items-center justify-center">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="4" y1="10" x2="20" y2="10"/><line x1="8" y1="6" x2="8" y2="7"/><line x1="8" y1="14" x2="8" y2="17"/></svg>
+              </div>
+              <h3 class="font-display text-2xl font-bold text-obsidian">Refrigerators</h3>
+              <p class="text-sm text-stone-600 leading-relaxed">
+                No-Frost Multi-Door, Digital Inverter 2-Door, and Tempered Glass-Finish refrigerators from 360L to 620L capacity.
+              </p>
+            </div>
+            <button onclick="navigateTo('refrigerators')" class="w-full py-3.5 rounded-xl bg-obsidian hover:bg-champagne hover:text-obsidian text-white font-bold text-sm transition">
+              View Refrigerators Catalog &rarr;
+            </button>
+          </div>
+
+          <!-- Deep Freezers Division -->
+          <div class="bg-white rounded-3xl p-7 border border-stonewarm shadow-xs hover:shadow-xl transition flex flex-col justify-between space-y-6">
+            <div class="space-y-3">
+              <div class="w-12 h-12 rounded-2xl bg-obsidian text-champagne flex items-center justify-center">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20"/><path d="M12 2v20"/><path d="m20 16-4-4 4-4"/><path d="m4 8 4 4-4 4"/></svg>
+              </div>
+              <h3 class="font-display text-2xl font-bold text-obsidian">Deep Freezers</h3>
+              <p class="text-sm text-stone-600 leading-relaxed">
+                Vertical 5, 6, and 7-Drawer No-Frost Deep Freezers &amp; Horizontal Chest Freezers with Fast-Freeze turbo cooling.
+              </p>
+            </div>
+            <button onclick="navigateTo('freezers')" class="w-full py-3.5 rounded-xl bg-obsidian hover:bg-champagne hover:text-obsidian text-white font-bold text-sm transition">
+              View Deep Freezers Catalog &rarr;
+            </button>
+          </div>
+
+          <!-- Washing Machines Division -->
+          <div class="bg-white rounded-3xl p-7 border border-stonewarm shadow-xs hover:shadow-xl transition flex flex-col justify-between space-y-6">
+            <div class="space-y-3">
+              <div class="w-12 h-12 rounded-2xl bg-obsidian text-champagne flex items-center justify-center">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="2" width="18" height="20" rx="2"/><circle cx="12" cy="13" r="5"/><line x1="3" y1="6" x2="21" y2="6"/></svg>
+              </div>
+              <h3 class="font-display text-2xl font-bold text-obsidian">Washing Machines</h3>
+              <p class="text-sm text-stone-600 leading-relaxed">
+                Front-Load Direct Drive Inverter, Top-Load Smart Wash, and Twin-Tub Washing Machines from 7 kg to 14 kg capacity.
+              </p>
+            </div>
+            <button onclick="navigateTo('washers')" class="w-full py-3.5 rounded-xl bg-obsidian hover:bg-champagne hover:text-obsidian text-white font-bold text-sm transition">
+              View Washing Machines Catalog &rarr;
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Appliance Collections Grid -->
+      <div>
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-amberdeep">Featured Showcase</span>
+            <h2 class="font-display text-2xl sm:text-4xl font-extrabold text-obsidian mt-1">Signature Models in Egypt</h2>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <a href="tel:19081" class="px-4 py-2.5 rounded-xl bg-hotline hover:bg-hotlinedark text-white font-mono tabular-nums text-xs font-extrabold transition">
+              Hotline: 19081
+            </a>
+            <a href="https://wa.me/201102670999" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-emeraldwa hover:bg-emerald-800 text-white tabular-nums text-xs font-bold transition">
+              WhatsApp: 01102670999
+            </a>
+          </div>
+        </div>
+
+        <div id="home-featured-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+
+      <!-- Crisp Specification Comparison Table -->
+      <div class="bg-white rounded-3xl p-6 sm:p-10 border border-stonewarm shadow-xs">
+        <div class="mb-6">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-amberdeep">Quick Technical Matrix</span>
+          <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-obsidian mt-1">Series Specification Comparison</h2>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-xs sm:text-sm">
+            <thead>
+              <tr class="border-b-2 border-obsidian text-obsidian">
+                <th class="py-3.5 px-4 font-display font-bold">Appliance Category</th>
+                <th class="py-3.5 px-4 font-display font-bold">Capacity Range</th>
+                <th class="py-3.5 px-4 font-display font-bold">Core Technology</th>
+                <th class="py-3.5 px-4 font-display font-bold">Standard Width</th>
+                <th class="py-3.5 px-4 font-display font-bold text-right">Direct Inquiry</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-stonewarm text-stone-700">
+              <tr class="hover:bg-alabaster transition">
+                <td class="py-4 px-4 font-bold text-obsidian">Multi-Door &amp; Glass Refrigerators</td>
+                <td class="py-4 px-4 font-mono tabular-nums">360L – 620L</td>
+                <td class="py-4 px-4">Digital Inverter • Tropical T-Class</td>
+                <td class="py-4 px-4 font-mono tabular-nums">60 cm – 90 cm</td>
+                <td class="py-4 px-4 text-right">
+                  <a href="tel:19081" class="inline-block px-3 py-1.5 rounded-lg bg-hotline text-white font-mono tabular-nums text-xs font-bold">Call 19081</a>
+                </td>
+              </tr>
+              <tr class="hover:bg-alabaster transition">
+                <td class="py-4 px-4 font-bold text-obsidian">Upright Drawer &amp; Chest Freezers</td>
+                <td class="py-4 px-4 font-mono tabular-nums">230L – 420L (5–7 Drawers)</td>
+                <td class="py-4 px-4">Total No-Frost • Fast-Freeze Boost</td>
+                <td class="py-4 px-4 font-mono tabular-nums">60 cm – 130 cm</td>
+                <td class="py-4 px-4 text-right">
+                  <a href="tel:19081" class="inline-block px-3 py-1.5 rounded-lg bg-hotline text-white font-mono tabular-nums text-xs font-bold">Call 19081</a>
+                </td>
+              </tr>
+              <tr class="hover:bg-alabaster transition">
+                <td class="py-4 px-4 font-bold text-obsidian">Front-Load, Top-Load &amp; Twin-Tub</td>
+                <td class="py-4 px-4 font-mono tabular-nums">7 kg – 14 kg</td>
+                <td class="py-4 px-4">Direct Drive Inverter • 1400 RPM</td>
+                <td class="py-4 px-4 font-mono tabular-nums">60 cm – 82 cm</td>
+                <td class="py-4 px-4 text-right">
+                  <a href="tel:19081" class="inline-block px-3 py-1.5 rounded-lg bg-hotline text-white font-mono tabular-nums text-xs font-bold">Call 19081</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Interactive Home Size & Kitchen Space Advisor -->
+      <div class="bg-white rounded-3xl p-8 sm:p-10 border border-stonewarm shadow-xs">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-5 space-y-3">
+            <span class="inline-block px-3 py-1 rounded-full bg-obsidian text-champagnelight text-xs font-bold uppercase tracking-wider">
+              Interactive Sizing Tool
+            </span>
+            <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-obsidian">
+              Home Size &amp; Kitchen Space Advisor
+            </h2>
+            <p class="text-stone-600 text-sm leading-relaxed">
+              Select your household size and kitchen alcove width (allowing 5 cm ventilation clearance) to view tailored capacity recommendations.
+            </p>
+          </div>
+
+          <div class="lg:col-span-7 bg-alabaster p-6 rounded-2xl border border-stonewarm space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-obsidian mb-1.5">Household Size</label>
+                <select id="advisor-family" onchange="updateKitchenAdvisor()" class="w-full px-4 py-3 rounded-xl bg-white border border-stonewarm text-sm font-semibold text-obsidian focus:outline-none focus:border-champagne">
+                  <option value="couple">1 – 2 People (Compact Apartment)</option>
+                  <option value="family" selected>3 – 5 People (Standard Egyptian Family)</option>
+                  <option value="extended">6+ People (Large Family Villa / Duplex)</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-obsidian mb-1.5">Kitchen Alcove Width</label>
+                <select id="advisor-width" onchange="updateKitchenAdvisor()" class="w-full px-4 py-3 rounded-xl bg-white border border-stonewarm text-sm font-semibold text-obsidian focus:outline-none focus:border-champagne">
+                  <option value="slim">Up to 70 cm Width (Standard Slot)</option>
+                  <option value="wide" selected>75 cm – 95 cm Width (Wide Kitchen)</option>
+                </select>
+              </div>
+            </div>
+
+            <div id="advisor-output" class="bg-white p-4 rounded-xl border border-stonewarm grid grid-cols-1 sm:grid-cols-3 gap-3 text-center">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Showroom Inquiry Strip -->
+      <div class="bg-obsidian text-alabaster rounded-3xl p-8 sm:p-10 shadow-xl border border-champagne/30">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-6 space-y-3">
+            <span class="inline-block px-3 py-1 rounded-full bg-champagne text-obsidian text-xs font-extrabold uppercase tracking-wider">
+              Direct Showroom Inquiry Desk
+            </span>
+            <h2 class="font-display text-2xl sm:text-3xl font-extrabold">
+              Connect With k service 1 Specialists Across Egypt
+            </h2>
+            <p class="text-stone-300 text-sm leading-relaxed">
+              Call our unified hotline or message us on WhatsApp for exact exterior measurements, color finishes, and regional delivery schedules.
+            </p>
+          </div>
+          <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <a href="tel:19081" class="flex items-center justify-center px-5 py-4 rounded-2xl bg-hotline hover:bg-hotlinedark text-white font-mono tabular-nums font-extrabold text-base transition shadow-md">
+              HOTLINE: 19081
+            </a>
+            <a href="https://wa.me/201102670999" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center px-5 py-4 rounded-2xl bg-emeraldwa hover:bg-emerald-800 text-white tabular-nums font-bold text-sm transition shadow-md">
+              WhatsApp: 01102670999
+            </a>
+            <a href="tel:01226439866" class="flex items-center justify-center px-5 py-3.5 rounded-2xl bg-white/5 hover:bg-champagne hover:text-obsidian text-white border border-white/15 font-mono tabular-nums font-bold text-sm transition">
+              Tel: 01226439866
+            </a>
+            <a href="tel:01227435877" class="flex items-center justify-center px-5 py-3.5 rounded-2xl bg-white/5 hover:bg-champagne hover:text-obsidian text-white border border-white/15 font-mono tabular-nums font-bold text-sm transition">
+              Tel: 01227435877
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ===================================================================
+         VIEW 2: REFRIGERATORS SHOWCASE
+    ==================================================================== -->
+    <section id="view-refrigerators" class="app-view hidden view-transition space-y-8">
+      <div class="bg-obsidian text-alabaster rounded-3xl p-8 sm:p-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6 border border-white/10">
+        <div class="space-y-2 max-w-2xl">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-champagnelight">k service 1 Cooling Division</span>
+          <h1 class="font-display text-3xl sm:text-5xl font-extrabold">No-Frost Multi-Door, Inverter &amp; Glass-Finish Refrigerators</h1>
+          <p class="text-stone-300 text-sm sm:text-base">
+            Engineered with Tropical T-Class digital inverter compressors for high Egyptian ambient temperatures, multi-air-flow cooling, and tempered glass finishes.
+          </p>
+        </div>
+        <a href="tel:19081" class="px-6 py-4 rounded-2xl bg-hotline hover:bg-hotlinedark text-white font-bold text-center shrink-0 shadow-lg transition">
+          <span class="block text-[10px] uppercase tracking-widest text-amber-200">Showroom Inquiry</span>
+          <span class="font-mono tabular-nums text-2xl font-extrabold">Call 19081</span>
+        </a>
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="bg-white p-5 rounded-2xl border border-stonewarm shadow-xs grid grid-cols-1 md:grid-cols-12 gap-4">
+        <div class="md:col-span-5">
+          <input id="fridge-search" type="text" oninput="renderCategoryGrid('Refrigerators', 'fridge-grid', 'fridge-search', 'fridge-filter')" placeholder="Search liters, multi-door, glass finish, digital inverter..." class="w-full px-4 py-3 rounded-xl bg-alabaster border border-stonewarm text-sm focus:outline-none focus:border-champagne" />
+        </div>
+        <div class="md:col-span-4">
+          <select id="fridge-filter" onchange="renderCategoryGrid('Refrigerators', 'fridge-grid', 'fridge-search', 'fridge-filter')" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-stonewarm text-sm text-obsidian font-medium focus:outline-none focus:border-champagne">
+            <option value="all">All Refrigerator Designs</option>
+            <option value="double">Digital Inverter 2-Door (360L – 490L)</option>
+            <option value="glass">Black &amp; Champagne Glass-Finish</option>
+            <option value="multidoor">No-Frost Multi-Door (580L+)</option>
+          </select>
+        </div>
+        <div class="md:col-span-3 flex items-center">
+          <a href="https://wa.me/201102670999?text=Hello%20k%20service%201%2C%20I%20would%20like%20details%20on%20Refrigerator%20models." target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-xl bg-emeraldwa hover:bg-emerald-800 text-white tabular-nums text-xs font-bold text-center transition">
+            Inquire on WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div id="fridge-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </section>
+
+    <!-- ===================================================================
+         VIEW 3: DEEP FREEZERS SHOWCASE
+    ==================================================================== -->
+    <section id="view-freezers" class="app-view hidden view-transition space-y-8">
+      <div class="bg-obsidian text-alabaster rounded-3xl p-8 sm:p-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6 border border-white/10">
+        <div class="space-y-2 max-w-2xl">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-champagnelight">k service 1 Freezing Division</span>
+          <h1 class="font-display text-3xl sm:text-5xl font-extrabold">Vertical 5/6/7-Drawer &amp; Horizontal Chest Deep Freezers</h1>
+          <p class="text-stone-300 text-sm sm:text-base">
+            Explore upright No-Frost drawer deep freezers with digital exterior thermostats alongside heavy-duty horizontal chest freezers with Fast-Freeze boost.
+          </p>
+        </div>
+        <a href="tel:19081" class="px-6 py-4 rounded-2xl bg-hotline hover:bg-hotlinedark text-white font-bold text-center shrink-0 shadow-lg transition">
+          <span class="block text-[10px] uppercase tracking-widest text-amber-200">Showroom Inquiry</span>
+          <span class="font-mono tabular-nums text-2xl font-extrabold">Call 19081</span>
+        </a>
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="bg-white p-5 rounded-2xl border border-stonewarm shadow-xs grid grid-cols-1 md:grid-cols-12 gap-4">
+        <div class="md:col-span-5">
+          <input id="freezer-search" type="text" oninput="renderCategoryGrid('Deep Freezers', 'freezer-grid', 'freezer-search', 'freezer-filter')" placeholder="Search 5 drawer, 6 drawer, 7 drawer, chest, fast-freeze..." class="w-full px-4 py-3 rounded-xl bg-alabaster border border-stonewarm text-sm focus:outline-none focus:border-champagne" />
+        </div>
+        <div class="md:col-span-4">
+          <select id="freezer-filter" onchange="renderCategoryGrid('Deep Freezers', 'freezer-grid', 'freezer-search', 'freezer-filter')" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-stonewarm text-sm text-obsidian font-medium focus:outline-none focus:border-champagne">
+            <option value="all">All Deep Freezer Designs</option>
+            <option value="upright">Vertical 5/6/7-Drawer No-Frost</option>
+            <option value="chest">Horizontal Chest Freezers</option>
+          </select>
+        </div>
+        <div class="md:col-span-3 flex items-center">
+          <a href="https://wa.me/201102670999?text=Hello%20k%20service%201%2C%20I%20would%20like%20details%20on%20Deep%20Freezer%20models." target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-xl bg-emeraldwa hover:bg-emerald-800 text-white tabular-nums text-xs font-bold text-center transition">
+            Inquire on WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div id="freezer-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </section>
+
+    <!-- ===================================================================
+         VIEW 4: WASHING MACHINES SHOWCASE
+    ==================================================================== -->
+    <section id="view-washers" class="app-view hidden view-transition space-y-8">
+      <div class="bg-obsidian text-alabaster rounded-3xl p-8 sm:p-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6 border border-white/10">
+        <div class="space-y-2 max-w-2xl">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-champagnelight">k service 1 Laundry Division</span>
+          <h1 class="font-display text-3xl sm:text-5xl font-extrabold">Front-Load Direct Drive, Top-Load &amp; Twin-Tub Washers</h1>
+          <p class="text-stone-300 text-sm sm:text-base">
+            Explore high-RPM Front-Load Direct Drive Inverter washing machines, Top-Load Smart Wash systems, and high-capacity Twin-Tub washers from 7 kg to 14 kg.
+          </p>
+        </div>
+        <a href="tel:19081" class="px-6 py-4 rounded-2xl bg-hotline hover:bg-hotlinedark text-white font-bold text-center shrink-0 shadow-lg transition">
+          <span class="block text-[10px] uppercase tracking-widest text-amber-200">Showroom Inquiry</span>
+          <span class="font-mono tabular-nums text-2xl font-extrabold">Call 19081</span>
+        </a>
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="bg-white p-5 rounded-2xl border border-stonewarm shadow-xs grid grid-cols-1 md:grid-cols-12 gap-4">
+        <div class="md:col-span-5">
+          <input id="washer-search" type="text" oninput="renderCategoryGrid('Washing Machines', 'washer-grid', 'washer-search', 'washer-filter')" placeholder="Search front load, top load, twin-tub, 8kg, 10kg, 1400 rpm..." class="w-full px-4 py-3 rounded-xl bg-alabaster border border-stonewarm text-sm focus:outline-none focus:border-champagne" />
+        </div>
+        <div class="md:col-span-4">
+          <select id="washer-filter" onchange="renderCategoryGrid('Washing Machines', 'washer-grid', 'washer-search', 'washer-filter')" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-stonewarm text-sm text-obsidian font-medium focus:outline-none focus:border-champagne">
+            <option value="all">All Washing Machine Types</option>
+            <option value="front">Front-Load Direct Drive Inverter</option>
+            <option value="top">Top-Load Smart Wash</option>
+            <option value="twintub">Twin-Tub Heavy Duty</option>
+          </select>
+        </div>
+        <div class="md:col-span-3 flex items-center">
+          <a href="https://wa.me/201102670999?text=Hello%20k%20service%201%2C%20I%20would%20like%20details%20on%20Washing%20Machines." target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-xl bg-emeraldwa hover:bg-emerald-800 text-white tabular-nums text-xs font-bold text-center transition">
+            Inquire on WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div id="washer-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </section>
+
+    <!-- ===================================================================
+         VIEW 5: BUYING GUIDES (Original Editorial Articles for AdSense)
+    ==================================================================== -->
+    <section id="view-guides" class="app-view hidden view-transition space-y-10">
+      <div class="bg-white rounded-3xl p-8 sm:p-12 border border-stonewarm">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-amberdeep">Editorial Appliance Guides</span>
+        <h1 class="font-display text-3xl sm:text-5xl font-extrabold text-obsidian mt-2">
+          Home Appliance Buying Guides for Egyptian Households
+        </h1>
+        <p class="text-stone-600 text-base mt-3 max-w-3xl">
+          Original engineering and home-planning insights from the <strong>k service 1</strong> product team to help you select the right capacity, compressor class, and wash mechanism.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <article class="bg-white rounded-3xl p-7 border border-stonewarm space-y-4">
+          <span class="px-3 py-1 rounded-full bg-obsidian text-champagnelight text-xs font-bold">Guide 01 • Summer Cooling</span>
+          <h2 class="font-display text-xl font-bold text-obsidian">Choosing Inverter Cooling for Egyptian Summer Heat</h2>
+          <p class="text-sm text-stone-600 leading-relaxed">
+            In Cairo, Giza, Delta governorates, and Upper Egypt, summer kitchen temperatures frequently rise above 38°C. A <strong>Tropical T-Class Digital Inverter</strong> refrigerator automatically modulates compressor speed to hold steady temperatures while reducing electricity draw.
+          </p>
+          <button onclick="navigateTo('refrigerators')" class="text-xs font-bold text-amberdeep hover:underline">Explore Inverter Refrigerators &rarr;</button>
+        </article>
+
+        <article class="bg-white rounded-3xl p-7 border border-stonewarm space-y-4">
+          <span class="px-3 py-1 rounded-full bg-obsidian text-champagnelight text-xs font-bold">Guide 02 • Storage Organization</span>
+          <h2 class="font-display text-xl font-bold text-obsidian">No-Frost Drawer Organization vs. Chest Capacity</h2>
+          <p class="text-sm text-stone-600 leading-relaxed">
+            Vertical <strong>5, 6, and 7-Drawer No-Frost Deep Freezers</strong> separate meats, poultry, vegetables, and baked goods into dedicated transparent compartments—eliminating manual defrosting—while horizontal chest freezers maximize bulk storage in a wide footprint.
+          </p>
+          <button onclick="navigateTo('freezers')" class="text-xs font-bold text-amberdeep hover:underline">Explore Deep Freezers &rarr;</button>
+        </article>
+
+        <article class="bg-white rounded-3xl p-7 border border-stonewarm space-y-4">
+          <span class="px-3 py-1 rounded-full bg-obsidian text-champagnelight text-xs font-bold">Guide 03 • Laundry Efficiency</span>
+          <h2 class="font-display text-xl font-bold text-obsidian">Front-Load Direct Drive vs. Top-Load Smart Wash</h2>
+          <p class="text-sm text-stone-600 leading-relaxed">
+            <strong>Front-Load Direct Drive Inverter</strong> machines deliver high 1400 RPM spin extraction and gentle steam hygiene using less water per cycle, whereas <strong>Top-Load Smart Wash</strong> and <strong>Twin-Tub</strong> models offer rapid cycle times and effortless upright loading.
+          </p>
+          <button onclick="navigateTo('washers')" class="text-xs font-bold text-amberdeep hover:underline">Explore Washing Machines &rarr;</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         VIEW 6: ABOUT & CONTACT
+    ==================================================================== -->
+    <section id="view-about" class="app-view hidden view-transition space-y-10">
+      <div class="bg-white rounded-3xl p-8 sm:p-12 border border-stonewarm grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7 space-y-4">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-amberdeep">About k service 1</span>
+          <h1 class="font-display text-3xl sm:text-5xl font-extrabold text-obsidian leading-tight">
+            Modern Home Appliance Catalog &amp; Showroom Portal in Egypt.
+          </h1>
+          <p class="text-stone-600 text-base leading-relaxed">
+            <strong>k service 1</strong> is an informational home appliance showroom showcase in Egypt specializing exclusively in new <strong>Refrigerators, Deep Freezers, and Washing Machines</strong>.
+          </p>
+          <p class="text-stone-600 text-sm leading-relaxed">
+            We serve households across <strong>Cairo, Giza, Alexandria, the Nile Delta, Canal Cities, and Upper Egypt</strong> with comprehensive model specifications, kitchen space planning, and direct showroom consultation via hotline and WhatsApp.
+          </p>
+          <div class="pt-2 flex flex-wrap gap-2 text-xs font-bold">
+            <span class="px-3 py-1.5 rounded-xl bg-alabaster border border-stonewarm text-obsidian">Cairo &amp; Giza Coverage</span>
+            <span class="px-3 py-1.5 rounded-xl bg-alabaster border border-stonewarm text-obsidian">Alexandria &amp; North Coast</span>
+            <span class="px-3 py-1.5 rounded-xl bg-alabaster border border-stonewarm text-obsidian">Delta &amp; Upper Egypt Delivery</span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 bg-obsidian text-alabaster p-7 rounded-3xl space-y-4 shadow-xl border border-champagne/30">
+          <h3 class="font-display text-xl font-bold text-champagnelight">Direct Showroom Contact Cards</h3>
+          <p class="text-xs text-stone-300">Speak with our appliance specialists daily from 10:00 AM to 10:00 PM EET:</p>
+
+          <div class="space-y-3 pt-1 text-sm">
+            <a href="tel:19081" class="flex items-center justify-between p-4 rounded-2xl bg-hotline hover:bg-hotlinedark transition shadow-md">
+              <span class="font-bold">Unified Hotline</span>
+              <span class="font-mono tabular-nums text-2xl font-extrabold">19081</span>
+            </a>
+            <a href="https://wa.me/201102670999" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3.5 rounded-2xl bg-emeraldwa hover:bg-emerald-800 transition">
+              <span class="font-semibold">WhatsApp Desk</span>
+              <span class="font-mono tabular-nums font-bold">01102670999</span>
+            </a>
+            <a href="tel:01226439866" class="flex items-center justify-between p-3.5 rounded-2xl bg-white/5 hover:bg-champagne hover:text-obsidian border border-white/10 transition">
+              <span class="font-semibold">Direct Phone 1</span>
+              <span class="font-mono tabular-nums font-bold">01226439866</span>
+            </a>
+            <a href="tel:01227435877" class="flex items-center justify-between p-3.5 rounded-2xl bg-white/5 hover:bg-champagne hover:text-obsidian border border-white/10 transition">
+              <span class="font-semibold">Direct Phone 2</span>
+              <span class="font-mono tabular-nums font-bold">01227435877</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Instant Callback Request Form -->
+      <div class="bg-white rounded-3xl p-8 sm:p-12 border border-stonewarm max-w-3xl mx-auto">
+        <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-obsidian mb-2">Request Instant Showroom Callback</h2>
+        <p class="text-sm text-stone-600 mb-6">
+          Leave your details below or dial Hotline <strong class="font-mono tabular-nums text-hotline">19081</strong> / WhatsApp <strong class="font-mono tabular-nums text-emeraldwa">01102670999</strong> for immediate assistance.
+        </p>
+
+        <form id="contact-form" onsubmit="handleContactSubmit(event)" class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold text-obsidian mb-1.5">Full Name *</label>
+              <input type="text" required placeholder="Your Name" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-stonewarm text-sm focus:outline-none focus:border-champagne" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-obsidian mb-1.5">Mobile / WhatsApp Number *</label>
+              <input type="tel" required placeholder="01X XXXX XXXX" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-stonewarm text-sm focus:outline-none focus:border-champagne" />
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold text-obsidian mb-1.5">Appliance Division</label>
+              <select class="w-full px-4 py-3 rounded-xl bg-alabaster border border-stonewarm text-sm focus:outline-none focus:border-champagne">
+                <option>No-Frost &amp; Inverter Refrigerators</option>
+                <option>Vertical Drawer &amp; Chest Deep Freezers</option>
+                <option>Front-Load, Top-Load &amp; Twin-Tub Washers</option>
+                <option>General Showroom Catalog Inquiry</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-obsidian mb-1.5">Governorate</label>
+              <input type="text" required placeholder="e.g., Cairo, Giza, Alexandria..." class="w-full px-4 py-3 rounded-xl bg-alabaster border border-stonewarm text-sm focus:outline-none focus:border-champagne" />
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-obsidian mb-1.5">Model or Capacity Question *</label>
+            <textarea rows="4" required placeholder="Let us know the liter capacity, kg load, or exterior dimensions you are exploring..." class="w-full px-4 py-3 rounded-xl bg-alabaster border border-stonewarm text-sm focus:outline-none focus:border-champagne"></textarea>
+          </div>
+          <button type="submit" class="px-6 py-3.5 rounded-xl bg-obsidian hover:bg-champagne hover:text-obsidian text-white font-bold text-sm transition">
+            Submit Callback Request
+          </button>
+        </form>
+
+        <div id="contact-success" class="hidden mt-4 p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-950 text-sm">
+          Thank you! Your request has been logged by the <strong>k service 1</strong> showroom team. For immediate phone assistance, dial <strong class="font-mono tabular-nums text-hotline">19081</strong> or WhatsApp <strong class="font-mono tabular-nums text-emeraldwa">01102670999</strong>.
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         VIEW 7: PRIVACY POLICY & TERMS OF USE
+         (Google Ads & Google AdSense Policy Compliant)
+    ==================================================================== -->
+    <section id="view-legal" class="app-view hidden view-transition space-y-8">
+      <div class="bg-obsidian text-alabaster rounded-3xl p-8 sm:p-12 border border-white/10">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-champagnelight">Transparency &amp; Google Publisher Compliance</span>
+        <h1 class="font-display text-3xl sm:text-5xl font-extrabold mt-2">Privacy Policy, Terms &amp; Consumer Information Notice</h1>
+        <p class="text-stone-300 text-sm mt-3">Last Updated: December 2026 • k service 1 (Egypt)</p>
+      </div>
+
+      <div class="bg-white rounded-3xl p-8 sm:p-12 border border-stonewarm space-y-8 text-sm text-stone-600 leading-relaxed max-w-4xl mx-auto">
+
+        <div class="space-y-3">
+          <h2 class="font-display text-2xl font-bold text-obsidian">1. Consumer Information Notice (Catalog Showcase)</h2>
+          <p>
+            <strong>k service 1</strong> operates as an informational home appliance catalog and showroom showcase in Egypt covering new <strong>Refrigerators, Deep Freezers, and Washing Machines</strong>. This website does not process online cart checkouts or electronic payments; all product specifications, model finishes, and regional delivery inquiries are handled directly through our published hotline and WhatsApp channels.
+          </p>
+        </div>
+
+        <div class="space-y-3 pt-4 border-t border-stonewarm">
+          <h2 class="font-display text-2xl font-bold text-obsidian">2. Privacy Policy &amp; Data Protection</h2>
+          <p>
+            In compliance with the <strong>Egyptian Personal Data Protection Law (Law No. 151 of 2020)</strong> and Google Ads / AdSense Publisher Policies, <strong>k service 1</strong> collects only the contact details you voluntarily submit in our callback form (name, mobile number, and governorate). We never sell, rent, or distribute personal data to third parties.
+          </p>
+        </div>
+
+        <div class="space-y-3 pt-4 border-t border-stonewarm">
+          <h2 class="font-display text-2xl font-bold text-obsidian">3. Cookie Disclosure &amp; Google AdSense</h2>
+          <p>
+            This portal uses local browser storage to remember your cookie consent selection and displays clearly labeled third-party advertising served by Google:
+          </p>
+          <ul class="list-disc pl-5 space-y-2">
+            <li>Third-party vendors, including Google, use cookies (including the <strong>DoubleClick DART cookie</strong>) to serve ads based on a user's prior visits to this website or other websites on the internet.</li>
+            <li>Google's use of advertising cookies enables it and its partners to serve relevant ads to visitors.</li>
+            <li>Visitors may opt out of personalized advertising by visiting <a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer" class="text-amberdeep underline font-semibold">Google Ad Settings</a> or <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer" class="text-amberdeep underline font-semibold">www.aboutads.info</a>.</li>
+          </ul>
+          <div class="pt-1">
+            <button onclick="openCookieBanner()" class="px-4 py-2.5 rounded-xl bg-alabaster hover:bg-obsidian hover:text-white text-obsidian font-semibold text-xs transition border border-stonewarm">
+              Manage Cookie Preferences
+            </button>
+          </div>
+        </div>
+
+        <div class="space-y-3 pt-4 border-t border-stonewarm">
+          <h2 class="font-display text-2xl font-bold text-obsidian">4. Official Contact Directory</h2>
+          <ul class="list-disc pl-5 space-y-1 font-semibold text-obsidian">
+            <li>Primary Hotline: <a href="tel:19081" class="font-mono tabular-nums text-hotline underline">19081</a></li>
+            <li>WhatsApp: <a href="https://wa.me/201102670999" target="_blank" rel="noopener noreferrer" class="font-mono tabular-nums text-emeraldwa underline">01102670999</a></li>
+            <li>Direct Phone Lines: <a href="tel:01226439866" class="font-mono tabular-nums text-obsidian underline">01226439866</a> / <a href="tel:01227435877" class="font-mono tabular-nums text-obsidian underline">01227435877</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Clearly Labeled Pre-Footer AdSense Slot -->
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-8 w-full">
+    <div class="bg-white border border-stonewarm rounded-2xl p-2.5 text-center">
+      <span class="block text-[10px] uppercase tracking-[0.22em] text-stone-400 mb-1">Advertisement</span>
+      <div class="max-w-4xl mx-auto h-20 rounded-xl bg-alabaster border border-dashed border-stone-300 flex flex-col items-center justify-center px-4">
+        <p class="text-xs font-medium text-stone-600">Google AdSense Responsive Horizontal Banner</p>
+        <p class="text-[11px] text-stone-400">Balanced editorial content and appliance catalog showcase</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-obsidian text-stone-300 border-t border-white/10 mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+        <!-- Brand & Prominent Hotline -->
+        <div class="space-y-4">
+          <span class="font-display text-2xl font-extrabold text-white block">
+            k service <span class="text-champagne">1</span>
+          </span>
+          <p class="text-xs text-stone-400 leading-relaxed">
+            New Refrigerators, Deep Freezers, and Washing Machines showroom catalog &amp; product inquiry portal across Egypt.
+          </p>
+          <div class="space-y-2 text-xs font-bold">
+            <a href="tel:19081" class="inline-block px-4 py-2 rounded-xl bg-hotline text-white font-mono tabular-nums text-sm font-extrabold">HOTLINE: 19081</a>
+            <a href="https://wa.me/201102670999" target="_blank" rel="noopener noreferrer" class="block text-emerald-400 hover:text-white pt-1 font-mono tabular-nums">WhatsApp: 01102670999</a>
+            <a href="tel:01226439866" class="block text-champagnelight hover:text-white font-mono tabular-nums">Tel: 01226439866</a>
+            <a href="tel:01227435877" class="block text-champagnelight hover:text-white font-mono tabular-nums">Tel: 01227435877</a>
+          </div>
+        </div>
+
+        <!-- Product Divisions -->
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-4">Appliance Divisions</h4>
+          <ul class="space-y-2.5 text-xs">
+            <li><button onclick="navigateTo('refrigerators')" class="hover:text-champagnelight transition">No-Frost &amp; Glass Refrigerators</button></li>
+            <li><button onclick="navigateTo('freezers')" class="hover:text-champagnelight transition">Vertical &amp; Chest Deep Freezers</button></li>
+            <li><button onclick="navigateTo('washers')" class="hover:text-champagnelight transition">Front-Load, Top-Load &amp; Twin-Tub</button></li>
+            <li><button onclick="navigateTo('guides')" class="hover:text-champagnelight transition">Egyptian Household Buying Guides</button></li>
+          </ul>
+        </div>
+
+        <!-- Direct Contact -->
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-4">Showroom Inquiries</h4>
+          <ul class="space-y-2.5 text-xs">
+            <li><a href="tel:19081" class="hover:text-champagnelight transition font-bold text-champagnelight">Call Hotline 19081</a></li>
+            <li><a href="https://wa.me/201102670999" target="_blank" rel="noopener noreferrer" class="hover:text-champagnelight transition">WhatsApp (01102670999)</a></li>
+            <li><button onclick="navigateTo('about')" class="hover:text-champagnelight transition">About &amp; Instant Callback</button></li>
+          </ul>
+        </div>
+
+        <!-- Policies -->
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-4">Legal &amp; Compliance</h4>
+          <ul class="space-y-2.5 text-xs">
+            <li><button onclick="navigateTo('legal')" class="hover:text-champagnelight transition">Privacy Policy</button></li>
+            <li><button onclick="navigateTo('legal')" class="hover:text-champagnelight transition">Terms of Use</button></li>
+            <li><button onclick="openCookieBanner()" class="hover:text-champagnelight transition underline">Cookie Preferences</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 mt-10 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center text-xs text-stone-400 gap-4">
+        <p>&copy; 2026 k service 1 Egypt. All rights reserved.</p>
+        <p class="font-mono tabular-nums font-bold text-white">Hotline: 19081 • WhatsApp: 01102670999</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Persistent High-Visibility Floating Quick-Contact Buttons -->
+  <div class="fixed bottom-5 right-5 z-40 flex flex-col gap-2.5">
+    <a href="tel:19081" aria-label="Call Hotline 19081" class="pulse-hotline flex items-center space-x-2.5 px-5 py-3.5 rounded-full bg-hotline hover:bg-hotlinedark text-white shadow-2xl border-2 border-white/25 font-mono tabular-nums font-extrabold text-sm transition">
+      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span>HOTLINE: 19081</span>
+    </a>
+    <a href="https://wa.me/201102670999?text=Hello%20k%20service%201%2C%20I%20would%20like%20to%20inquire%20about%20your%20home%20appliances." target="_blank" rel="noopener noreferrer" aria-label="Inquire on WhatsApp 01102670999" class="flex items-center space-x-2 px-5 py-3 rounded-full bg-emeraldwa hover:bg-emerald-800 text-white shadow-xl tabular-nums font-bold text-xs transition">
+      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <span>WhatsApp 01102670999</span>
+    </a>
+  </div>
+
+  <!-- =====================================================================
+       APPLIANCE TECHNICAL SPECIFICATIONS MODAL
+  ====================================================================== -->
+  <div id="product-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-obsidian/80 backdrop-blur-xs">
+    <div class="bg-white rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-stonewarm p-6 sm:p-8 relative">
+      <button onclick="closeProductModal()" aria-label="Close Specifications" class="absolute top-5 right-5 px-3 py-2 rounded-xl bg-alabaster hover:bg-stone-200 text-obsidian font-bold text-xs transition">
+        Close &times;
+      </button>
+      <div id="product-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Cookie Consent Banner -->
+  <div id="cookie-banner" class="fixed bottom-4 inset-x-4 sm:inset-x-auto sm:left-6 sm:bottom-6 sm:max-w-md z-50 bg-obsidian text-alabaster p-6 rounded-3xl shadow-2xl border border-champagne/40 hidden">
+    <div class="space-y-3">
+      <h3 class="font-display text-base font-bold">Cookie &amp; Privacy Notice</h3>
+      <p class="text-xs text-stone-300 leading-relaxed">
+        <strong>k service 1</strong> uses cookies to remember your preferences and support Google Ads/AdSense compliance. View our 
+        <button onclick="navigateTo('legal')" class="underline text-champagnelight hover:text-white">Privacy Policy</button>.
+      </p>
+      <div class="flex flex-wrap gap-2 pt-1">
+        <button onclick="saveCookieConsent('all')" class="px-4 py-2 rounded-xl bg-champagne hover:bg-champagnelight text-obsidian text-xs font-extrabold transition">
+          Accept All
+        </button>
+        <button onclick="saveCookieConsent('essential')" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold transition">
+          Essential Only
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT APPLICATION LOGIC -->
+  <script>
+    // Complete Showroom Product Showcase Data (No Cart / No Prices / Zero Repair Mentions)
+    const appliancesCatalog = [
+      // REFRIGERATORS
+      {
+        id: 'ks1-rf-485',
+        sku: 'KS1-RF485IX',
+        name: 'k service 1 485L Digital Inverter 2-Door No-Frost Refrigerator',
+        category: 'Refrigerators',
+        filterGroup: 'double',
+        featured: true,
+        capacity: '485 Liters (Net)',
+        tech: 'Digital Inverter Compressor • Tropical T-Class Multi-Airflow',
+        finish: 'Brushed Metallic Graphite',
+        dimensions: '70 cm W × 72 cm D × 182 cm H',
+        energyClass: 'Class A++ Energy Saver',
+        description: 'Engineered for high Egyptian summer ambient temperatures with exterior LED touch thermostat, rapid bottle cooling compartment, and tempered glass shelves.',
+        svgType: 'fridge'
+      },
+      {
+        id: 'ks1-rf-540',
+        sku: 'KS1-RF540BG',
+        name: 'k service 1 540L Tempered Black Glass-Finish Refrigerator',
+        category: 'Refrigerators',
+        filterGroup: 'glass',
+        featured: true,
+        capacity: '540 Liters (Net)',
+        tech: 'Dual-Zone No-Frost Inverter • Active Deodorizer Filter',
+        finish: 'Obsidian Black Tempered Glass',
+        dimensions: '76 cm W × 74 cm D × 185 cm H',
+        energyClass: 'Class A++ Energy Saver',
+        description: 'Architectural flat-front black tempered glass exterior with recessed champagne handles, humidity-controlled vegetable crispers, and panoramic LED lighting.',
+        svgType: 'fridge'
+      },
+      {
+        id: 'ks1-rf-620',
+        sku: 'KS1-RF620MD',
+        name: 'k service 1 620L No-Frost Multi-Door French Refrigerator',
+        category: 'Refrigerators',
+        filterGroup: 'multidoor',
+        featured: false,
+        capacity: '620 Liters (Net)',
+        tech: 'Triple-Cooling Inverter • Convertible Flex-Zone Drawer',
+        finish: 'Brushed Champagne Inox',
+        dimensions: '90 cm W × 76 cm D × 188 cm H',
+        energyClass: 'Class A+++ Eco Inverter',
+        description: 'Flagship wide-body multi-door refrigerator offering full-width platter storage, independent freezer drawers, and instant Super-Cool boost.',
+        svgType: 'fridge'
+      },
+
+      // DEEP FREEZERS
+      {
+        id: 'ks1-df-7d',
+        sku: 'KS1-DF700S',
+        name: 'k service 1 Vertical 7-Drawer No-Frost Deep Freezer',
+        category: 'Deep Freezers',
+        filterGroup: 'upright',
+        featured: true,
+        capacity: '320 Liters • 7 Transparent Drawers',
+        tech: '100% No-Frost • Exterior Digital Fast-Freeze Panel',
+        finish: 'Brushed Stainless Graphite',
+        dimensions: '60 cm W × 65 cm D × 178 cm H',
+        energyClass: 'Class A+ High Efficiency',
+        description: 'Vertical 7-drawer No-Frost deep freezer featuring rapid Fast-Freeze turbo mode, acoustic open-door alert, and reinforced transparent pull-out drawers.',
+        svgType: 'upright_freezer'
+      },
+      {
+        id: 'ks1-df-5d',
+        sku: 'KS1-DF520W',
+        name: 'k service 1 Vertical 5-Drawer No-Frost Deep Freezer',
+        category: 'Deep Freezers',
+        filterGroup: 'upright',
+        featured: false,
+        capacity: '235 Liters • 5 Deep Drawers',
+        tech: 'Multi-Vent No-Frost Cooling • Electronic Thermostat',
+        finish: 'Warm Alabaster White',
+        dimensions: '60 cm W × 63 cm D × 146 cm H',
+        energyClass: 'Class A+ High Efficiency',
+        description: 'Space-saving upright deep freezer tailored for modern Egyptian apartments, providing frost-free storage across 5 deep organizer drawers.',
+        svgType: 'upright_freezer'
+      },
+      {
+        id: 'ks1-df-c400',
+        sku: 'KS1-CH400T',
+        name: 'k service 1 400L Horizontal Chest Deep Freezer',
+        category: 'Deep Freezers',
+        filterGroup: 'chest',
+        featured: false,
+        capacity: '400 Liters • Dual Wire Baskets',
+        tech: 'Tropical T-Class Compressor • Fast-Freeze Boost Switch',
+        finish: 'Gloss White Anti-Corrosion Steel',
+        dimensions: '130 cm W × 68 cm D × 85 cm H',
+        energyClass: 'Tropical Climate Rated (T-Class)',
+        description: 'High-capacity horizontal chest freezer built with high-density thermal insulation, counter-balanced safety hinges, and embossed aluminum interior.',
+        svgType: 'chest_freezer'
+      },
+
+      // WASHING MACHINES
+      {
+        id: 'ks1-wm-9f',
+        sku: 'KS1-WM914DD',
+        name: 'k service 1 9 kg Front-Load Direct Drive Inverter Washer',
+        category: 'Washing Machines',
+        filterGroup: 'front',
+        featured: true,
+        capacity: '9 kg Drum • 1400 RPM Spin',
+        tech: 'Direct Drive Inverter Motor • Steam Hygiene Care',
+        finish: 'Metallic Slate Graphite',
+        dimensions: '60 cm W × 56 cm D × 85 cm H',
+        energyClass: 'Class A+++ Eco Inverter',
+        description: 'Ultra-quiet front-load washing machine featuring 15 automated fabric programs, 15-minute quick wash, and stainless steel pearl-care drum.',
+        svgType: 'front_washer'
+      },
+      {
+        id: 'ks1-wm-11t',
+        sku: 'KS1-WM110SW',
+        name: 'k service 1 11 kg Top-Load Smart Wash Machine',
+        category: 'Washing Machines',
+        filterGroup: 'top',
+        featured: true,
+        capacity: '11 kg Family Drum',
+        tech: 'Direct Drive Smart Pulsator • 3D Waterfall Jet',
+        finish: 'Brushed Silver Inox',
+        dimensions: '61 cm W × 63 cm D × 99 cm H',
+        energyClass: 'Class A+ High Efficiency',
+        description: 'High-capacity top-load washer with soft-close tempered glass lid, dual lint filters, and dedicated heavy bedding cycle.',
+        svgType: 'top_washer'
+      },
+      {
+        id: 'ks1-wm-14tt',
+        sku: 'KS1-WM140TT',
+        name: 'k service 1 14 kg Twin-Tub Heavy-Duty Washing Machine',
+        category: 'Washing Machines',
+        filterGroup: 'twintub',
+        featured: false,
+        capacity: '14 kg Wash / 8 kg High-Speed Spin',
+        tech: 'Dual Independent Motors • Wind-Jet Spin Dryer',
+        finish: 'Two-Tone White & Obsidian Lid',
+        dimensions: '82 cm W × 49 cm D × 101 cm H',
+        energyClass: 'High-Efficiency Dual Motor',
+        description: 'Extra-large Twin-Tub washer built for continuous family laundry cycles with soak timer, rust-proof body, and rapid spin-dry extraction.',
+        svgType: 'top_washer'
+      }
+    ];
+
+    function getApplianceSVG(type) {
+      const svgs = {
+        fridge: `
+          <rect x="78" y="14" width="84" height="126" rx="8" fill="#1C1E24" stroke="#C8963E" stroke-width="2"/>
+          <line x1="78" y1="54" x2="162" y2="54" stroke="#C8963E" stroke-width="1.8"/>
+          <rect x="110" y="28" width="20" height="11" rx="2.5" fill="#121316" stroke="#C8963E" stroke-width="1"/>
+          <circle cx="116" cy="33.5" r="1.3" fill="#DFB15B"/>
+          <circle cx="124" cy="33.5" r="1.3" fill="#DFB15B"/>
+          <rect x="150" y="28" width="4" height="18" rx="2" fill="#C8963E"/>
+          <rect x="150" y="64" width="4" height="32" rx="2" fill="#C8963E"/>
+        `,
+        upright_freezer: `
+          <rect x="80" y="16" width="80" height="124" rx="8" fill="#FFFFFF" stroke="#121316" stroke-width="2"/>
+          <rect x="108" y="23" width="24" height="8" rx="2" fill="#C8963E"/>
+          <rect x="88" y="38" width="64" height="92" rx="4" fill="#FAF9F6" stroke="#E8E4DC" stroke-width="1"/>
+          <line x1="88" y1="56" x2="152" y2="56" stroke="#C8963E" stroke-width="1.2"/>
+          <line x1="88" y1="74" x2="152" y2="74" stroke="#C8963E" stroke-width="1.2"/>
+          <line x1="88" y1="92" x2="152" y2="92" stroke="#C8963E" stroke-width="1.2"/>
+          <line x1="88" y1="110" x2="152" y2="110" stroke="#C8963E" stroke-width="1.2"/>
+        `,
+        chest_freezer: `
+          <rect x="46" y="48" width="148" height="86" rx="8" fill="#FFFFFF" stroke="#121316" stroke-width="2"/>
+          <line x1="46" y1="68" x2="194" y2="68" stroke="#C8963E" stroke-width="2"/>
+          <rect x="106" y="55" width="28" height="7" rx="3" fill="#C8963E"/>
+          <rect x="164" y="114" width="18" height="10" rx="2" fill="#121316"/>
+          <circle cx="170" cy="119" r="1.5" fill="#DFB15B"/>
+        `,
+        front_washer: `
+          <rect x="74" y="32" width="92" height="106" rx="8" fill="#1C1E24" stroke="#C8963E" stroke-width="2"/>
+          <line x1="74" y1="54" x2="166" y2="54" stroke="#C8963E" stroke-width="1.5"/>
+          <circle cx="120" cy="43" r="4.5" fill="#C8963E"/>
+          <rect x="138" y="39" width="18" height="8" rx="2" fill="#121316"/>
+          <circle cx="120" cy="94" r="28" fill="#121316" stroke="#C8963E" stroke-width="3"/>
+          <circle cx="120" cy="94" r="19" fill="#2A2D36"/>
+          <path d="M108 97C114 90 126 101 132 94" stroke="#DFB15B" stroke-width="2.5" stroke-linecap="round"/>
+        `,
+        top_washer: `
+          <rect x="76" y="26" width="88" height="112" rx="8" fill="#FFFFFF" stroke="#121316" stroke-width="2"/>
+          <rect x="76" y="26" width="88" height="18" rx="4" fill="#121316"/>
+          <circle cx="102" cy="35" r="2" fill="#DFB15B"/>
+          <circle cx="114" cy="35" r="2" fill="#DFB15B"/>
+          <circle cx="126" cy="35" r="2" fill="#DFB15B"/>
+          <rect x="86" y="50" width="68" height="8" rx="3" fill="#C8963E"/>
+        `
+      };
+
+      return `
+        <svg class="w-full h-40" viewBox="0 0 240 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="120" cy="142" rx="76" ry="5" fill="#121316" fill-opacity="0.1"/>
+          ${svgs[type] || svgs.fridge}
+        </svg>
+      `;
+    }
+
+    // Hero Horizontal Category Tabs Data
+    const heroShowcaseData = {
+      fridge: {
+        badge: 'Tropical T-Class Inverter',
+        title: '485L – 620L No-Frost & Glass Refrigerators',
+        specs: 'Multi-Airflow Cooling • Tempered Glass • Class A++',
+        dimensions: 'Width: 70 cm – 90 cm • Height: 182 cm – 188 cm',
+        svgType: 'fridge',
+        view: 'refrigerators',
+        ctaLabel: 'Explore Refrigerators →'
+      },
+      freezer: {
+        badge: 'Digital Fast-Freeze',
+        title: 'Vertical 5/6/7-Drawer & Chest Deep Freezers',
+        specs: 'Total No-Frost Drawers • Turbo Fast-Freeze • T-Class',
+        dimensions: 'Vertical Width: 60 cm • Chest Width: 130 cm',
+        svgType: 'upright_freezer',
+        view: 'freezers',
+        ctaLabel: 'Explore Deep Freezers →'
+      },
+      washer: {
+        badge: 'Direct Drive Inverter',
+        title: '7 kg – 14 kg Front-Load, Top-Load & Twin-Tub',
+        specs: '1400 RPM Spin • Steam Hygiene • Smart Wash Pulsator',
+        dimensions: 'Front/Top Width: 60 cm • Twin-Tub: 82 cm',
+        svgType: 'front_washer',
+        view: 'washers',
+        ctaLabel: 'Explore Washing Machines →'
+      }
+    };
+
+    function switchHeroTab(key) {
+      const data = heroShowcaseData[key];
+      if (!data) return;
+
+      document.querySelectorAll('.hero-tab-btn').forEach(btn => {
+        btn.classList.remove('bg-obsidian', 'text-champagnelight');
+        btn.classList.add('text-stone-700');
+      });
+      const activeBtn = document.getElementById(`hero-tab-${key}`);
+      if (activeBtn) {
+        activeBtn.classList.add('bg-obsidian', 'text-champagnelight');
+        activeBtn.classList.remove('text-stone-700');
+      }
+
+      const panel = document.getElementById('hero-tab-panel');
+      if (panel) {
+        panel.innerHTML = `
+          <div class="bg-alabaster rounded-2xl p-4 border border-stonewarm flex items-center justify-center">
+            ${getApplianceSVG(data.svgType)}
+          </div>
+          <div class="space-y-1.5">
+            <span class="inline-block px-2.5 py-0.5 rounded-full bg-obsidian text-champagnelight text-[11px] font-bold">
+              ${data.badge}
+            </span>
+            <h3 class="font-display text-xl font-extrabold text-obsidian">${data.title}</h3>
+            <p class="text-xs text-stone-600 font-medium">${data.specs}</p>
+            <p class="font-mono tabular-nums text-[11px] text-stone-500">${data.dimensions}</p>
+          </div>
+        `;
+      }
+
+      const cta = document.getElementById('hero-tab-cta');
+      if (cta) {
+        cta.textContent = data.ctaLabel;
+        cta.onclick = () => navigateTo(data.view);
+      }
+    }
+
+    // SPA View Switcher
+    function navigateTo(viewId) {
+      document.querySelectorAll('.app-view').forEach(sec => sec.classList.add('hidden'));
+      const target = document.getElementById(`view-${viewId}`);
+      if (target) target.classList.remove('hidden');
+
+      document.querySelectorAll('.nav-link, .mobile-nav-link').forEach(btn => {
+        if (btn.dataset.nav === viewId) {
+          btn.classList.add('bg-obsidian', 'text-champagnelight');
+          btn.classList.remove('text-obsidian', 'hover:bg-stone-200/70');
+        } else {
+          btn.classList.remove('bg-obsidian', 'text-champagnelight');
+          btn.classList.add('text-obsidian', 'hover:bg-stone-200/70');
         }
+      });
 
-        function navigateTo(pageId) {
-            document.querySelectorAll('.page-section').forEach(sec => sec.classList.remove('active'));
-            const target = document.getElementById('page-' + pageId);
-            if (target) target.classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
 
-            document.querySelectorAll('.nav-btn').forEach(btn => {
-                if (btn.dataset.nav === pageId) {
-                    btn.style.backgroundColor = '#0284c7';
-                    btn.classList.add('text-white', 'shadow-sm');
-                    btn.classList.remove('text-slate-700', 'hover:bg-slate-100');
-                } else {
-                    btn.style.backgroundColor = 'transparent';
-                    btn.classList.remove('text-white', 'shadow-sm');
-                    btn.classList.add('text-slate-700', 'hover:bg-slate-100');
-                }
-            });
+    function toggleMobileMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
 
-            document.querySelectorAll('.mobile-nav-btn').forEach(btn => {
-                if (btn.dataset.nav === pageId) {
-                    btn.style.backgroundColor = '#0284c7';
-                    btn.classList.add('text-white');
-                    btn.classList.remove('text-slate-700', 'hover:bg-slate-100');
-                } else {
-                    btn.style.backgroundColor = 'transparent';
-                    btn.classList.remove('text-white');
-                    btn.classList.add('text-slate-700', 'hover:bg-slate-100');
-                }
-            });
+    // Build Pure Showcase Appliance Card HTML (No Cart / No Prices)
+    function buildApplianceCard(item) {
+      const waMsg = encodeURIComponent(`Hello k service 1, I would like to inquire about model: ${item.name} (${item.sku})`);
+      return `
+        <div class="bg-white rounded-3xl border border-stonewarm overflow-hidden shadow-xs hover:shadow-xl transition duration-300 flex flex-col justify-between group">
+          <div>
+            <div onclick="openProductModal('${item.id}')" class="cursor-pointer bg-alabaster p-5 relative border-b border-stonewarm">
+              <div class="flex items-center justify-between">
+                <span class="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-obsidian text-champagnelight">
+                  ${item.category}
+                </span>
+                <span class="text-[11px] font-bold text-amberdeep tabular-nums">${item.capacity}</span>
+              </div>
+              <div class="mt-3 group-hover:scale-105 transition duration-300">
+                ${getApplianceSVG(item.svgType)}
+              </div>
+            </div>
 
-            window.scrollTo({ top: 0, behavior: 'smooth' });
+            <div class="p-6 space-y-2.5">
+              <div class="flex items-center justify-between text-[11px] text-stone-400 font-mono tabular-nums">
+                <span>${item.sku}</span>
+                <span class="font-sans font-semibold text-obsidian bg-alabaster border border-stonewarm px-2 py-0.5 rounded-md">${item.energyClass}</span>
+              </div>
+              <h3 onclick="openProductModal('${item.id}')" class="cursor-pointer font-display text-lg font-bold text-obsidian group-hover:text-amberdeep transition leading-snug">
+                ${item.name}
+              </h3>
+              <p class="text-xs text-stone-600 line-clamp-2 leading-relaxed">${item.description}</p>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6 pt-3 border-t border-stonewarm space-y-2.5">
+            <button onclick="openProductModal('${item.id}')" class="w-full py-2.5 rounded-xl bg-alabaster hover:bg-obsidian hover:text-white text-obsidian border border-stonewarm text-xs font-bold transition">
+              View Full Specifications
+            </button>
+
+            <div class="grid grid-cols-2 gap-2">
+              <a href="tel:19081" class="py-2.5 rounded-xl bg-hotline hover:bg-hotlinedark text-white font-mono tabular-nums text-xs font-extrabold text-center transition">
+                Call 19081
+              </a>
+              <a href="https://wa.me/201102670999?text=${waMsg}" target="_blank" rel="noopener noreferrer" class="py-2.5 rounded-xl bg-emeraldwa hover:bg-emerald-800 text-white text-xs font-bold text-center transition">
+                Inquire on WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderHomeFeatured() {
+      const container = document.getElementById('home-featured-grid');
+      if (!container) return;
+      const featured = appliancesCatalog.filter(p => p.featured);
+      container.innerHTML = featured.map(buildApplianceCard).join('');
+    }
+
+    function renderCategoryGrid(categoryName, gridId, searchId, filterId) {
+      const grid = document.getElementById(gridId);
+      if (!grid) return;
+
+      const query = (document.getElementById(searchId)?.value || '').toLowerCase();
+      const filterVal = document.getElementById(filterId)?.value || 'all';
+
+      const filtered = appliancesCatalog.filter(item => {
+        if (item.category !== categoryName) return false;
+        const matchText = item.name.toLowerCase().includes(query) ||
+                          item.capacity.toLowerCase().includes(query) ||
+                          item.tech.toLowerCase().includes(query) ||
+                          item.finish.toLowerCase().includes(query);
+
+        const matchGroup = (filterVal === 'all') || (item.filterGroup === filterVal);
+        return matchText && matchGroup;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full bg-white rounded-3xl p-12 text-center border border-stonewarm">
+            <p class="font-display text-xl font-bold text-obsidian">No matching models found</p>
+            <p class="text-sm text-stone-500 mt-1">Clear your search filter or call Hotline <strong class="font-mono tabular-nums text-hotline">19081</strong> for full showroom availability.</p>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(buildApplianceCard).join('');
+    }
+
+    // Product Technical Specifications Modal (No Cart / No Prices)
+    function openProductModal(productId) {
+      const item = appliancesCatalog.find(p => p.id === productId);
+      if (!item) return;
+
+      const waMsg = encodeURIComponent(`Hello k service 1, I am inquiring about: ${item.name} (Model: ${item.sku})`);
+      const modal = document.getElementById('product-modal');
+      const body = document.getElementById('product-modal-body');
+
+      body.innerHTML = `
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+          <div class="md:col-span-5 bg-alabaster rounded-2xl p-6 flex flex-col items-center justify-center border border-stonewarm">
+            ${getApplianceSVG(item.svgType)}
+            <span class="text-xs font-bold text-amberdeep mt-3 tabular-nums">${item.capacity}</span>
+          </div>
+          <div class="md:col-span-7 space-y-4">
+            <div class="flex items-center space-x-2">
+              <span class="px-3 py-1 rounded-full bg-obsidian text-champagnelight text-xs font-bold">${item.category}</span>
+              <span class="font-mono tabular-nums text-xs text-stone-500">${item.sku}</span>
+            </div>
+            <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-obsidian">${item.name}</h2>
+            <p class="text-sm text-stone-600 leading-relaxed">${item.description}</p>
+
+            <div class="bg-alabaster p-4 rounded-2xl border border-stonewarm space-y-2 text-xs">
+              <p><strong class="text-obsidian">Capacity:</strong> <span class="tabular-nums">${item.capacity}</span></p>
+              <p><strong class="text-obsidian">Cooling / Motor Tech:</strong> ${item.tech}</p>
+              <p><strong class="text-obsidian">Exterior Finish:</strong> ${item.finish}</p>
+              <p><strong class="text-obsidian">Dimensions:</strong> <span class="font-mono tabular-nums">${item.dimensions}</span></p>
+              <p><strong class="text-obsidian">Efficiency Class:</strong> ${item.energyClass}</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2">
+              <a href="tel:19081" class="px-4 py-3.5 rounded-xl bg-hotline hover:bg-hotlinedark text-white font-mono tabular-nums font-extrabold text-xs text-center transition">
+                Call Hotline: 19081
+              </a>
+              <a href="https://wa.me/201102670999?text=${waMsg}" target="_blank" rel="noopener noreferrer" class="px-4 py-3.5 rounded-xl bg-emeraldwa hover:bg-emerald-800 text-white font-bold text-xs text-center transition">
+                Inquire on WhatsApp
+              </a>
+            </div>
+            <div class="flex items-center justify-center gap-4 text-xs font-semibold text-stone-500 pt-1">
+              <span>Direct Showroom Lines:</span>
+              <a href="tel:01226439866" class="font-mono tabular-nums text-obsidian hover:underline">01226439866</a>
+              <span>•</span>
+              <a href="tel:01227435877" class="font-mono tabular-nums text-obsidian hover:underline">01227435877</a>
+            </div>
+          </div>
+        </div>
+      `;
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeProductModal() {
+      const modal = document.getElementById('product-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Interactive Home Size & Kitchen Space Advisor
+    function updateKitchenAdvisor() {
+      const family = document.getElementById('advisor-family')?.value || 'family';
+      const width = document.getElementById('advisor-width')?.value || 'wide';
+      const output = document.getElementById('advisor-output');
+      if (!output) return;
+
+      let fridgeRec = '485L 2-Door Inverter (70 cm W)';
+      let freezerRec = '5-Drawer No-Frost (60 cm W)';
+      let washerRec = '9 kg Direct Drive Inverter';
+
+      if (family === 'couple') {
+        fridgeRec = '360L – 410L Digital Inverter';
+        freezerRec = '5-Drawer Vertical (60 cm W)';
+        washerRec = '7 kg – 8 kg Front-Load';
+      } else if (family === 'family') {
+        fridgeRec = width === 'wide' ? '540L Glass-Finish (76 cm)' : '485L 2-Door Inverter (70 cm)';
+        freezerRec = '6 or 7-Drawer Vertical';
+        washerRec = '9 kg – 11 kg Smart Wash';
+      } else if (family === 'extended') {
+        fridgeRec = width === 'wide' ? '620L Multi-Door (90 cm)' : '540L + Vertical Freezer';
+        freezerRec = '7-Drawer or 400L Chest';
+        washerRec = '11 kg Top-Load / 14 kg Twin-Tub';
+      }
+
+      output.innerHTML = `
+        <div class="p-3 rounded-xl bg-alabaster border border-stonewarm">
+          <span class="block text-[10px] uppercase font-bold text-stone-400">Refrigerator</span>
+          <span class="font-display text-sm font-extrabold text-obsidian tabular-nums">${fridgeRec}</span>
+        </div>
+        <div class="p-3 rounded-xl bg-alabaster border border-stonewarm">
+          <span class="block text-[10px] uppercase font-bold text-stone-400">Deep Freezer</span>
+          <span class="font-display text-sm font-extrabold text-obsidian tabular-nums">${freezerRec}</span>
+        </div>
+        <div class="p-3 rounded-xl bg-alabaster border border-stonewarm">
+          <span class="block text-[10px] uppercase font-bold text-stone-400">Washing Machine</span>
+          <span class="font-display text-sm font-extrabold text-obsidian tabular-nums">${washerRec}</span>
+        </div>
+      `;
+    }
+
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      e.target.reset();
+      const msg = document.getElementById('contact-success');
+      msg.classList.remove('hidden');
+      setTimeout(() => msg.classList.add('hidden'), 7000);
+    }
+
+    function checkCookieConsent() {
+      try {
+        if (!localStorage.getItem('kservice1_cookie_consent')) {
+          document.getElementById('cookie-banner').classList.remove('hidden');
         }
+      } catch (e) {
+        document.getElementById('cookie-banner').classList.remove('hidden');
+      }
+    }
 
-        function toggleMobileMenu() {
-            document.getElementById('mobile-menu').classList.toggle('hidden');
-        }
+    function saveCookieConsent(choice) {
+      try {
+        localStorage.setItem('kservice1_cookie_consent', choice);
+      } catch (e) {}
+      document.getElementById('cookie-banner').classList.add('hidden');
+    }
 
-        function selectBrandAndBook(brandName) {
-            navigateTo('home');
-            const brandInput = document.getElementById('applianceBrand');
-            if (brandInput) brandInput.value = brandName;
-            setTimeout(() => {
-                const formEl = document.getElementById('booking-form-section');
-                if (formEl) {
-                    formEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                    document.getElementById('customerName').focus();
-                }
-            }, 150);
-        }
+    function openCookieBanner() {
+      document.getElementById('cookie-banner').classList.remove('hidden');
+    }
 
-        function selectApplianceAndScroll(applianceName) {
-            const appSelect = document.getElementById('applianceType');
-            if (appSelect) appSelect.value = applianceName;
-            const formEl = document.getElementById('booking-form-section');
-            if (formEl) {
-                formEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                document.getElementById('customerName').focus();
-            }
-        }
-
-        function showToast(message, isSuccess = false) {
-            const toastBox = document.getElementById('toast-box');
-            const toastContent = document.getElementById('toast-content');
-            const toastIcon = document.getElementById('toast-icon');
-            const toastMessage = document.getElementById('toast-message');
-            toastMessage.textContent = message;
-            if (isSuccess) {
-                toastContent.className = 'bg-emerald-700 text-white px-5 py-4 rounded-2xl shadow-2xl flex items-center gap-3 border border-emerald-400/30';
-                toastIcon.className = 'fa-solid fa-circle-check text-2xl text-emerald-300';
-            } else {
-                toastContent.className = 'bg-red-600 text-white px-5 py-4 rounded-2xl shadow-2xl flex items-center gap-3 border border-white/20';
-                toastIcon.className = 'fa-solid fa-circle-exclamation text-2xl';
-            }
-            toastBox.classList.remove('hidden');
-            setTimeout(() => toastBox.classList.add('hidden'), 4000);
-        }
-
-        // Submit Form to WhatsApp WITHOUT showing 19081 or center name in the sent message
-        function submitToWhatsApp(event) {
-            event.preventDefault();
-            const name = document.getElementById('customerName').value.trim();
-            const phone = document.getElementById('customerPhone').value.trim();
-            const address = document.getElementById('customerAddress').value.trim();
-            const appliance = document.getElementById('applianceType').value;
-            const brand = document.getElementById('applianceBrand').value.trim();
-            const fault = document.getElementById('faultDescription').value.trim() || 'لم يتم تحديد تفاصيل إضافية';
-
-            if (!name || !phone || !address || !brand) {
-                showToast('يرجى ملء جميع الحقول الإجبارية (الاسم، رقم الهاتف، العنوان، وماركة الجهاز).');
-                return;
-            }
-
-            const whatsappMessage = [
-                'طلب حجز موعد صيانة جديد',
-                '----------------------------------',
-                `الاسم بالكامل: ${name}`,
-                `رقم الهاتف: ${phone}`,
-                `العنوان / المنطقة: ${address}`,
-                `نوع الجهاز: ${appliance}`,
-                `ماركة الجهاز: ${brand}`,
-                `وصف العطل: ${fault}`,
-                '----------------------------------',
-                'يرجى تأكيد موعد زيارة الفني المختص.'
-            ].join('\n');
-
-            const whatsappNumber = '201102670999';
-            const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
-
-            showToast('جاري تحويلك إلى واتساب لتأكيد حجز الموعد...', true);
-            setTimeout(() => {
-                window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
-            }, 400);
-        }
-
-        window.onload = function() {
-            renderBrands();
-        };
-    </script>
+    // Initialize Application
+    window.addEventListener('DOMContentLoaded', () => {
+      switchHeroTab('fridge');
+      renderHomeFeatured();
+      renderCategoryGrid('Refrigerators', 'fridge-grid', 'fridge-search', 'fridge-filter');
+      renderCategoryGrid('Deep Freezers', 'freezer-grid', 'freezer-search', 'freezer-filter');
+      renderCategoryGrid('Washing Machines', 'washer-grid', 'washer-search', 'washer-filter');
+      updateKitchenAdvisor();
+      navigateTo('home');
+      checkCookieConsent();
+    });
+  </script>
 </body>
 </html>
